@@ -1,1 +1,16 @@
-{ "name": "history-research-skills", "description": "Skills for historical research", "owner": { "name": "Hao Zhu (朱浩)" }, "plugins": [ { "name": "historical-source-extraction", "source": "./skills/historical-source-extraction", "description": "Turn printed historical sources into checked data, from project design to delivery, with every figure and event traced to its page", "version": "0.1.0", "license": "MIT", "skills": ["./"] } ] }
+{
+  "name": "history-research-skills",
+  "description": "Skills for historical research",
+  "owner": {
+    "name": "Hao Zhu (朱浩)"
+  },
+  "plugins": [
+    {
+      "name": "historical-source-extraction",
+      "source": "./",
+      "description": "Turn printed historical sources into checked data, from project design to delivery, with every figure and event traced to its page",
+      "version": "0.1.0",
+      "license": "MIT"
+    }
+  ]
+}
