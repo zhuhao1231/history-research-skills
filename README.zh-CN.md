@@ -73,6 +73,20 @@ npx skills add zhuhao1231/history-research-skills
 - 抄下凡例：单位、收录范围、收录门槛、调查日期。这些常常随版次改变。
 - 记下原书能自己证明什么：合计、编号、重印的数、目录的次序。
 
+例如一册统计年鉴的第 120 到 129 页，清单是这样：
+
+| 表号 | 表题 | 年份 | 页 | 应有的行 |
+|---|---|---|---|---|
+| 99 | 工場数、馬力数、従業者（府県別） | 1921 | 120–121 | 47 个府县、总计 |
+| 100 | 各種工業戸数 | 1907–1921 | 122 | 15 年 |
+| 101 | 各種工業平均一日従業者 | 1907–1921 | 123–124 | 15 年 |
+| 102 | 各種工業生産高 | 1907–1921 | 125–126 | 15 年 |
+| 103 | 各種工業戸数（府県別） | 1921 | 127–129 | 47 个府县、总计 |
+
+有了它，读完一对就知道少了哪一年、哪个县。第 100 表和第 103 表的题名几乎相同，一张按年，一张按府县，只看题名会混在一起。跨页的表，左右两页还要按行对齐。
+
+<sub>表：据内閣統計局編《日本帝国統計年鑑》第 42 回，東京統計協会。[查看原书](https://dl.ndl.go.jp/pid/974431/1/77)</sub>
+
 ### 切割和定位
 
 先切割版面，再识读。这样「这里有没有字」和「这个字是什么」就分开了。
@@ -117,6 +131,18 @@ npx skills add zhuhao1231/history-research-skills
 - **不告诉它预期的合计和原来的读数。** 看得见合计，就容易凑数。
 - **由程序收回。** 答案按位置入表，和别的读数放在一起比较。重建以后成品里的缺口消失了，才算补上。
 - **抽查没有疑点的页。** 没有报错的地方有没有错，只有这样才知道。
+
+一份任务可以这样写：
+
+```text
+读这一页的名录，结果写到 answers/vol12_p045.csv。
+图：scans/vol12/p045.jpg，只读左页。
+竖排，从右到左，一列一个条目，每个条目从上到下 11 栏。
+从右边框抄到左边框，一列不漏，每栏写上原书印的栏名。
+「同」照抄。空白写 [空白]，横线写 [横线]，认不出写 [?]。
+拿不准的字写最可能的一个，其他可能写进「异读」栏。
+不要改正，也不要补全。最后说明这一页有没有特别的地方。
+```
 
 ### 入表
 
@@ -165,7 +191,13 @@ npx skills add zhuhao1231/history-research-skills
 
 <sub>图：大蔵省銀行局編《銀行総覧》第 32 回，国光印刷，大正 15 年（1926），[第 181 页](https://dl.ndl.go.jp/pid/986296/1/100)（一）、[第 277 页](https://dl.ndl.go.jp/pid/986296/1/148)（二）、[第 176 页](https://dl.ndl.go.jp/pid/986296/1/98)（三）。</sub>
 
-也有核对全部通过、数据却不能直接用的情况。比如某一年的数和上一年完全相同，而相关的数已经变了，可能是编者沿用了旧数。这样的数照录，并在说明里提醒。
+**核对全部通过，数据也可能不能直接用。** 下图是相邻两年的统计年鉴。群馬、神奈川、福井三县 1922 年的工场数（2）和 1921 年（1）一模一样，各县相加也等于印刷的总计。表下的注（3）写明了原因：标＊的是大正 10 年（1921）的数。
+
+1922 年自己的数在同一张表的右页。那里按职工人数分组（4），群馬各组相加是 1,193，不是 4,478。把标＊各县的数都换成各组之和，全国总计从 55,455 变成 50,395，正好等于右页各组的总计。
+
+![相邻两年的工场表。1：1921 年。2：1922 年，红框的三县和 1921 年相同。3：表下的注。4：1922 年表的右页，按职工人数分组，绿框是同样三县。](assets/example-yearbook.png)
+
+<sub>图：内閣統計局編《日本帝国統計年鑑》，東京統計協会，[第 42 回第 120 页](https://dl.ndl.go.jp/pid/974431/1/77)（1），[第 43 回第 120 至 121 页](https://dl.ndl.go.jp/pid/974432/1/77)（2 至 4）。</sub>
 
 ### 文字史料
 
@@ -190,6 +222,14 @@ npx skills add zhuhao1231/history-research-skills
 - 有日期的事件可以推算出每年的状态，并注明哪些是当年所印，哪些是推算。
 - 地名保留当时的写法，另接到固定年份的行政区划，方便前后比较。
 
+三个例子，都见于《官報》的告示：
+
+| 史料里的情况 | 怎样连接 |
+|---|---|
+| 三重县有两个上野邮局，一个在伊贺，一个在河芸郡，后者 1924 年改称伊勢上野 | 名称相同，是两个局 |
+| 1925 年 11 月，奈良县丹波市局停办电信，由附近的天理教本部前局接办，次日这个局改称丹波市 | 名称没有变，已经换了一个局 |
+| 1905 年 12 月 7 日的一则告示，同时改了 330 个市内局的名称 | 名称变了，还是原来的局 |
+
 关系清单要写明两端。下图里「自行」是名单最上面的银行自己，「同」有时代表地名，有时代表银行。蓝框的三笔从另一端又印了一次，两处互相印证，作网络分析时只算一笔。
 
 ![图 1 是一家银行支店的往来名单，红框是这家店的名称。图 2 按地方排列。蓝框是两处都印了的三笔往来。](assets/example-exchange.png)
@@ -206,6 +246,20 @@ npx skills add zhuhao1231/history-research-skills
 - **更正清单：** 改了哪一格，原来印什么，现在用什么，依据是什么。
 - **缺漏和推定清单：** 哪些没有，哪些看不清，哪些是推定的。推定的可以一次剔除。
 - **数据说明：** 史料、单位、范围、做法、检查过什么、还有什么问题。
+
+研究用表的几行：
+
+| 年 | 府县 | 工场数 | 出处 | 说明 |
+|---|---|---:|---|---|
+| 1921 | 群馬 | 4,478 | 年鉴第 42 回，120 页 | |
+| 1922 | 群馬 | 1,193 | 年鉴第 43 回，121 页 | 120 页印的 4,478 是 1921 年的数，这里用 121 页各组之和 |
+| 1922 | 埼玉 | 1,423 | 年鉴第 43 回，120 页 | |
+
+更正清单的一行：
+
+| 出处 | 位置 | 原书印的 | 改用 | 依据 |
+|---|---|---:|---:|---|
+| 外国貿易月表 1928 年 7 月，104 页 | 輸出，神戸，関東州 | 1,307,582 | 13,017,582 | 行合计、列合计都少 11,710,000 |
 
 小任务不需要这么多，一张表加几句说明就够。
 
@@ -255,22 +309,52 @@ npx skills add zhuhao1231/history-research-skills
 
 ## 安装
 
-**各种工具通用：** 运行下面这行，按提示选择要装到哪个工具。需要 Node.js。
+最简单的办法是运行下面这行，按提示选择 Codex、Claude Code 或其他工具。需要 Node.js。
 
 ```bash
 npx skills add zhuhao1231/history-research-skills
 ```
 
-**Claude Code 插件：**
+### Codex
+
+可以用上面那行，也可以作为插件安装：
+
+```bash
+codex plugin marketplace add zhuhao1231/history-research-skills
+codex plugin add historical-source-extraction@history-research-skills
+```
+
+或者在 Codex 里直接说：
+
+```text
+$skill-installer 安装 https://github.com/zhuhao1231/history-research-skills/tree/main/skills/historical-source-extraction
+```
+
+装好以后，说明要做什么就行。想指定用它，输入 `$`，再选 historical-source-extraction。没有出现时，重新启动 Codex。
+
+### Claude Code
+
+可以用上面那行，也可以作为插件安装：
 
 ```bash
 claude plugin marketplace add zhuhao1231/history-research-skills
 claude plugin install historical-source-extraction@history-research-skills
 ```
 
-**Claude 应用或 claude.ai：** 下载 [historical-source-extraction.zip](download/historical-source-extraction.zip)。先在设置里打开代码执行，再进入 **Plugins**，点 **Add**，选 **Upload plugin**。如果侧栏显示的是 **Customize**，就进入 **Skills**，点 **+** 上传。
+装好以后，说明要做什么就行。想指定用它，输入 `/`，再选 historical-source-extraction。
 
-**手动安装：** 把 [skills/historical-source-extraction](skills/historical-source-extraction/) 整个文件夹复制到所用工具的技能文件夹。
+### Claude 应用和 claude.ai
+
+下载 [historical-source-extraction.zip](download/historical-source-extraction.zip)。先在设置里打开代码执行，再进入 **Plugins**，点 **Add**，选 **Upload plugin**。如果侧栏显示的是 **Customize**，就进入 **Skills**，点 **+** 上传。
+
+### 手动安装
+
+把 [skills/historical-source-extraction](skills/historical-source-extraction/) 整个文件夹复制到下面的位置：
+
+| 工具 | 所有项目都能用 | 只在一个项目里用 |
+|---|---|---|
+| Codex | `~/.agents/skills/` | `.agents/skills/` |
+| Claude Code | `~/.claude/skills/` | `.claude/skills/` |
 
 ## 使用前请注意
 

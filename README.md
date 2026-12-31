@@ -73,6 +73,20 @@ Each picture is one instance. The method is not limited to that kind of source.
 - Copy the explanatory notes: units, coverage, threshold for inclusion, survey date. They often change between editions.
 - Note what the book can prove about itself: totals, running numbers, reprinted figures, the order of the contents list.
 
+For pages 120 to 129 of one statistical yearbook, the list looks like this:
+
+| Table | Title | Years | Pages | Rows expected |
+|---|---|---|---|---|
+| 99 | 工場数、馬力数、従業者（府県別）: factories, horsepower, workers by prefecture | 1921 | 120–121 | 47 prefectures, total |
+| 100 | 各種工業戸数: establishments by industry | 1907–1921 | 122 | 15 years |
+| 101 | 各種工業平均一日従業者: average daily workers by industry | 1907–1921 | 123–124 | 15 years |
+| 102 | 各種工業生産高: output by industry | 1907–1921 | 125–126 | 15 years |
+| 103 | 各種工業戸数（府県別）: establishments by industry and prefecture | 1921 | 127–129 | 47 prefectures, total |
+
+With this list, a missing year or prefecture shows at once. Tables 100 and 103 have almost the same title, but one runs by year and the other by prefecture, so the title alone would mix them up. In a table that covers two pages, the left and right halves also have to be matched row by row.
+
+<sub>Based on 内閣統計局 (ed.), <i>日本帝国統計年鑑</i> [Statistical Yearbook of the Empire of Japan], No. 42, 東京統計協会. [View the original](https://dl.ndl.go.jp/pid/974431/1/77)</sub>
+
 ### Cutting and positioning
 
 Cut first, read second. This separates "is something printed here" from "what does it say".
@@ -117,6 +131,18 @@ Current models can find a page, crop it and use the context. So give them the pr
 - **Do not show the expected total or earlier readings.** A reader who sees them makes the numbers fit.
 - **Let a program take the answers in,** by position, beside the other readings. A gap is closed when it is gone from the rebuilt table.
 - **Sample pages without any doubtful cell.** It is the only way to learn whether the quiet parts are right.
+
+A task can be written like this:
+
+```text
+Read the directory on this page and write it to answers/vol12_p045.csv.
+Image: scans/vol12/p045.jpg, left page only.
+Vertical text, right to left. One entry per column, 11 fields from top to bottom.
+Copy every column from the right frame to the left frame, with the printed heading of each field.
+同 stays 同. Write [blank] for a blank, [dash] for a printed dash, [?] for an unreadable character.
+Where a character is unclear, give the best reading and put others in the column "alternatives".
+Do not correct or complete anything. At the end, note anything unusual about the page.
+```
 
 ### Assembly
 
@@ -165,7 +191,13 @@ Use whatever the source offers:
 
 <sub>Source: 大蔵省銀行局 (ed.), <i>銀行総覧</i> [Directory of Banks], No. 32, 国光印刷, 1926, [p. 181](https://dl.ndl.go.jp/pid/986296/1/100) (1), [p. 277](https://dl.ndl.go.jp/pid/986296/1/148) (2), [p. 176](https://dl.ndl.go.jp/pid/986296/1/98) (3).</sub>
 
-Data can also pass every check and still be unfit for use as they stand. If one year's figure is identical to the year before while related figures have moved, the compilers may have carried the old one over. It is kept as printed, with a warning in the note.
+**Data can pass every check and still be unfit for use as they stand.** Below are the yearbooks of two successive years. For 群馬 (Gunma), 神奈川 (Kanagawa) and 福井 (Fukui), the number of factories in 1922 (2) is exactly that of 1921 (1), and the prefectures still add up to the printed total. The note under the table (3) gives the reason: figures marked ＊ are those of 大正十年, 1921.
+
+The figures for 1922 are on the right-hand page of the same table, grouped by number of workers (4). The groups for Gunma add up to 1,193, not 4,478. When every marked prefecture is replaced by the sum of its groups, the national total falls from 55,455 to 50,395, which is exactly the total of the groups on the right-hand page.
+
+![Factory tables of two successive years. 1: 1921. 2: 1922, with three prefectures in red frames identical to 1921. 3: the note under the table. 4: the right-hand page of the 1922 table, grouped by number of workers, with the same three prefectures in green frames.](assets/example-yearbook.png)
+
+<sub>Source: 内閣統計局 (ed.), <i>日本帝国統計年鑑</i> [Statistical Yearbook of the Empire of Japan], 東京統計協会, [No. 42, p. 120](https://dl.ndl.go.jp/pid/974431/1/77) (1), [No. 43, pp. 120–121](https://dl.ndl.go.jp/pid/974432/1/77) (2 to 4).</sub>
 
 ### Texts
 
@@ -190,6 +222,14 @@ The contents list names one office, the text has five. The next notice shows tha
 - From dated events, the state in each year can be computed. Mark what was printed for that year and what was inferred.
 - Keep place names as printed, and add the unit in one fixed year for comparison over time.
 
+Three examples, all from notices in the Official Gazette (官報):
+
+| In the source | How to link |
+|---|---|
+| Mie Prefecture had two post offices named 上野, one in Iga and one in Kawage District. The second was renamed 伊勢上野 in 1924 | One name, two offices |
+| In November 1925 the office 丹波市 in Nara Prefecture stopped its telegraph service. The nearby office 天理教本部前 took it over, and was renamed 丹波市 the next day | The name stays, the office is another one |
+| One notice of 7 December 1905 renamed 330 city offices | The names change, the offices stay |
+
 A list of relations needs both ends. Below, 自行 is the bank at the head of the list itself, and 同 stands sometimes for the place, sometimes for the bank. The three relations in blue frames are printed again from the other end. The two confirm each other, and for a network they count once.
 
 ![1: the correspondents of one bank branch, whose name is in the red frame. 2: the part ordered by place. Blue frames: three relations that are printed in both.](assets/example-exchange.png)
@@ -206,6 +246,20 @@ A list of relations needs both ends. Below, 自行 is the bank at the head of th
 - **Corrections:** which cell, what is printed, what is used instead, and why.
 - **Gaps and estimates:** what is missing, unreadable or estimated. Estimates can be removed in one step.
 - **A data note:** source, units, coverage, method, checks, and known problems.
+
+A few rows of a table for research:
+
+| Year | Prefecture | Factories | Source | Note |
+|---|---|---:|---|---|
+| 1921 | 群馬 | 4,478 | Yearbook No. 42, p. 120 | |
+| 1922 | 群馬 | 1,193 | Yearbook No. 43, p. 121 | The 4,478 printed on p. 120 is the figure for 1921. This is the sum of the groups on p. 121 |
+| 1922 | 埼玉 | 1,423 | Yearbook No. 43, p. 120 | |
+
+One row of the list of corrections:
+
+| Source | Cell | Printed | Used | Evidence |
+|---|---|---:|---:|---|
+| 外国貿易月表, July 1928, p. 104 | Exports, 神戸, 関東州 | 1,307,582 | 13,017,582 | Row total and column total are both 11,710,000 short |
 
 A small job needs less: one table and a few lines are enough.
 
@@ -255,22 +309,52 @@ After installing, give your agent the scans and say what you need:
 
 ## Install
 
-**Any supported tool.** Run this line and choose where to install it. It needs Node.js.
+The simplest way is to run this line and choose Codex, Claude Code or another tool. It needs Node.js.
 
 ```bash
 npx skills add zhuhao1231/history-research-skills
 ```
 
-**Claude Code plugin.**
+### Codex
+
+Use the line above, or install it as a plugin:
+
+```bash
+codex plugin marketplace add zhuhao1231/history-research-skills
+codex plugin add historical-source-extraction@history-research-skills
+```
+
+Or ask inside Codex:
+
+```text
+$skill-installer install https://github.com/zhuhao1231/history-research-skills/tree/main/skills/historical-source-extraction
+```
+
+Then just say what you need. To call it by name, type `$` and choose historical-source-extraction. If it does not appear, restart Codex.
+
+### Claude Code
+
+Use the line above, or install it as a plugin:
 
 ```bash
 claude plugin marketplace add zhuhao1231/history-research-skills
 claude plugin install historical-source-extraction@history-research-skills
 ```
 
-**Claude app or claude.ai.** Download [historical-source-extraction.zip](download/historical-source-extraction.zip). Turn on code execution in the settings, open **Plugins**, choose **Add**, then **Upload plugin**. If the sidebar shows **Customize** instead, go to **Skills**, click **+**, and upload it there.
+Then just say what you need. To call it by name, type `/` and choose historical-source-extraction.
 
-**By hand.** Copy the folder [skills/historical-source-extraction](skills/historical-source-extraction/) into the skills folder of your tool.
+### Claude app and claude.ai
+
+Download [historical-source-extraction.zip](download/historical-source-extraction.zip). Turn on code execution in the settings, open **Plugins**, choose **Add**, then **Upload plugin**. If the sidebar shows **Customize** instead, go to **Skills**, click **+**, and upload it there.
+
+### By hand
+
+Copy the whole folder [skills/historical-source-extraction](skills/historical-source-extraction/) to one of these places:
+
+| Tool | For all projects | For one project |
+|---|---|---|
+| Codex | `~/.agents/skills/` | `.agents/skills/` |
+| Claude Code | `~/.claude/skills/` | `.claude/skills/` |
 
 ## Before you use it
 
