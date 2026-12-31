@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use these skills in your research, please cite them as below."
+title: "History research skills"
+type: software
+authors:
+  - family-names: Zhu
+    given-names: Hao
+    alias: 朱浩
+version: 0.1.0
+license: MIT
