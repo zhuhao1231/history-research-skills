@@ -19,7 +19,7 @@ A check points to places worth looking at. It does not decide, and silence does 
 - The same figure is often printed again next year, as "same period last year".
 - State at the start + openings − closings = state at the end. From one year's full list and the next year's list of changes, a year whose volume is missing can be rebuilt; the following full list then checks it.
 - A list or panel: present before and after, but not in between.
-- A figure exactly equal to last year's while related figures moved may have been carried over by the compilers.
+- A figure exactly equal to last year's while related figures moved may have been carried over by the compilers. Look for a mark beside it and a note under the table, then for a breakdown elsewhere in the same table that holds the current figure.
 
 **Within a directory or list**
 
