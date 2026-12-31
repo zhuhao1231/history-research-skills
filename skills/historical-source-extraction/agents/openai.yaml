@@ -1,0 +1,4 @@
+interface:
+  display_name: "Historical source extraction"
+  short_description: "Turn printed historical sources into checked data"
+  default_prompt: "Use $historical-source-extraction to turn these scans into a table that can be traced to each page."
