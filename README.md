@@ -81,6 +81,8 @@ Tables with printed lines are cut along them. In a vertical directory without li
 
 ![Left: a page of a vertical directory. Right: the page cut into cells. Red lines separate 20 entries, blue lines separate 11 fields, and entry 4 is in yellow.](assets/example-factory.png)
 
+<sub>Source: 農商務省商工局工務課 (ed.), <i>工場通覧</i> [Survey of Factories], as of the end of December 1909, 日本工業協会, p. 199. [View the original](https://dl.ndl.go.jp/pid/802718/1/140)</sub>
+
 This page has 20 entries, 11 fields and 220 cells. Nothing is printed between the entries, and names and addresses are often squeezed into two small lines. Each boundary bends separately in each field, so it is not straight. The program marks the places where a character is still cut or could belong to either side. Here it placed 192 of 209 boundary segments correctly by itself, and 17 were moved after looking at the image.
 
 Readings are attached to a position on the image, not to a row number. When the cutting is improved later, old readings are carried over by position and nothing has to be read again.
@@ -127,6 +129,8 @@ An entry that holds several kinds of content becomes several tables joined by a 
 
 ![Red frame: the firm itself. Blue frame: its officers. Green frame: its three sub-branches. At the far left the next firm begins.](assets/example-company.png)
 
+<sub>Source: 商業興信所 (ed.), <i>日本全国諸会社役員録</i> [Directory of Company Officers in Japan], No. 23, 商業興信所, 1915, part 1, p. 387. [View the original](https://dl.ndl.go.jp/pid/936473/1/288)</sub>
+
 | Table | One row is | From the picture |
 |---|---|---|
 | Firms | One firm | 合資會社大西銀行, 堺市甲斐町, founded May 1881 (明治14), capital 100,000 |
@@ -153,9 +157,13 @@ Use whatever the source offers:
 
 ![A trade table by port and region. Red frame: the misprinted 1,307,582. Blue frame: the printed column total, 49,732,204.](assets/example-trade.png)
 
+<sub>Source: 大蔵省 (ed.), <i>外国貿易月表</i> [Monthly Return of the Foreign Trade of Japan], July 1928, 大蔵省, p. 104, trade of each port with China, January to June. [View the original](https://dl.ndl.go.jp/pid/1143018/1/56)</sub>
+
 **A sum that agrees does not prove that all is well.** The directory below prints three branches of one bank on different pages, and the second carries no bank name. Given to the next bank, every row would still look complete. But the head office notes 管外支店三（大阪二、石川一）, three branches elsewhere, two in Osaka and one in Ishikawa, and the comparison shows the error.
 
 ![Three details from a directory. 1: the note under the head office. 2: two branches in Osaka, the second without a bank name. 3: one branch in Ishikawa.](assets/example-owada.png)
+
+<sub>Source: 大蔵省銀行局 (ed.), <i>銀行総覧</i> [Directory of Banks], No. 32, 国光印刷, 1926, [p. 181](https://dl.ndl.go.jp/pid/986296/1/100) (1), [p. 277](https://dl.ndl.go.jp/pid/986296/1/148) (2), [p. 176](https://dl.ndl.go.jp/pid/986296/1/98) (3).</sub>
 
 Data can also pass every check and still be unfit for use as they stand. If one year's figure is identical to the year before while related figures have moved, the compilers may have carried the old one over. It is kept as printed, with a warning in the note.
 
@@ -164,6 +172,8 @@ Data can also pass every check and still be unfit for use as they stand. If one 
 One row is one thing that happened to one party. Contents lists and headlines often name only the first item, so read to the end of the text, into the next column or page.
 
 ![Right: the start of a notice. Left: the next column. Red frames: five post offices that begin telegraph service. Blue frame: three telegraph stations closed the same day by another notice.](assets/example-gazette.png)
+
+<sub>Source: <i>官報</i> [Official Gazette], No. 2631, 8 October 1935, p. 223, Ministry of Communications notices 2615 and 2616. [View the original](https://dl.ndl.go.jp/pid/2959110/1/2)</sub>
 
 The contents list names one office, the text has five. The next notice shows that three of them only took over an existing telegraph station. Reading the contents alone misses four, and reading the first notice alone counts three new places too many.
 
@@ -184,7 +194,9 @@ A list of relations needs both ends. Below, 自行 is the bank at the head of th
 
 ![1: the correspondents of one bank branch, whose name is in the red frame. 2: the part ordered by place. Blue frames: three relations that are printed in both.](assets/example-exchange.png)
 
-<sub>Pictures: [工場通覧, 1909](https://dl.ndl.go.jp/pid/802718/1/140) (printed p. 199), [日本全国諸会社役員録 No. 23](https://dl.ndl.go.jp/pid/936473/1/288) (part 1, p. 387), [外国貿易月表, June 1928](https://dl.ndl.go.jp/pid/1143018/1/56) (p. 104), [銀行総覧 No. 32](https://dl.ndl.go.jp/pid/986296), [官報 No. 2631](https://dl.ndl.go.jp/pid/2959110/1/2) (p. 223), [内外為替取組便覧](https://dl.ndl.go.jp/pid/800689/1/40) (p. 67 of the part by bank, p. 6 of the part by place), all openly available in the National Diet Library Digital Collections, Japan. They are details; coloured lines, frames and numbers were added.</sub>
+<sub>Source: 東京銀行集会所 (ed.), <i>内外為替取組便覧</i> [Handbook of Domestic and Foreign Exchange Relations], 東京銀行集会所, 1906, [part by bank, p. 67](https://dl.ndl.go.jp/pid/800689/1/40) (1), [part by place, p. 6](https://dl.ndl.go.jp/pid/800689/1/49) (2).</sub>
+
+<sub>All pictures are details from openly available items in the National Diet Library Digital Collections, Japan. Coloured lines, frames and numbers were added.</sub>
 
 ## What you get
 
