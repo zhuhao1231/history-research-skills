@@ -278,7 +278,7 @@ Use whatever the source offers:
 
 **The size of a difference hints at its cause.** Equal to one row: that row is missing or doubled. Ten or a hundred times: the unit. Two neighbouring rows with opposite signs: a shift. The same difference every year: look only at the year it began.
 
-**Correct only with two pieces of evidence.** Below, one column adds up to 11,710,000 less than its printed total, and the row total is off by the same amount. Both point to the cell in the red frame: 1,307,582 should be 13,017,582, one digit was lost in printing. The printed figure is kept and the correction recorded beside it.
+**Correct only with two pieces of evidence.** Below, the figures in the last column, Kwantung, add up to 11,710,000 less than its printed total, so one of them is wrong. Put one lost digit back into the framed 1,307,582 and it becomes 13,017,582, which closes the gap exactly. No other figure in the column can do that. The Total column to the left covers China only and leaves Kwantung out, so the row totals cannot show this error. The printed figure is kept and the correction recorded beside it.
 
 ![A trade table by port and region. Red frame: the misprinted 1,307,582. Blue frame: the printed column total, 49,732,204.](../assets/example-trade.png)
 
@@ -357,7 +357,7 @@ One row of the list of corrections:
 
 | Source | Cell | Printed | Used | Evidence |
 |---|---|---:|---:|---|
-| 外国貿易月表, July 1928, p. 104 | Exports, 神戸, 関東州 | 1,307,582 | 13,017,582 | Row total and column total are both 11,710,000 short |
+| 外国貿易月表, July 1928, p. 104 | Exports, 神戸, 関東州 | 1,307,582 | 13,017,582 | The column is 11,710,000 short of its printed total; one lost digit in this cell accounts for all of it |
 
 Finally, go back to the criteria written down in the design. When each is met, the project is finished. A small job needs less: one table and a few lines are enough.
 
@@ -684,7 +684,7 @@ npx skills add zhuhao1231/research-skills --skill historical-source-extraction
 
 **差异的大小能提示原因。** 正好等于一行，多半是漏了或重了这一行；差十倍、百倍，查单位；相邻两行一正一负，多半是错位；各年差一样多，只查差异开始的那一年。
 
-**有两条证据才改。** 下图一栏各行相加，比印刷的通计少 11,710,000，行合计也差同样多。两个合计都指向红框那一格：1,307,582 应是 13,017,582，原书少印了一位。原书的数照录，更正另记。
+**有两条证据才改。** 下图最右边的「關東州」一栏，各行相加比印刷的通计少 11,710,000，可见其中有一个数不对。红框的 1,307,582 补回漏掉的一位，就是 13,017,582，差额正好补足，这一栏的其他数都做不到。左边的「合計」只算支那各部，不含关东州，所以从行合计看不出这个错。原书的数照录，更正另记。
 
 ![一张按港口和地区排列的贸易表。红框是印错的 1,307,582，蓝框是这一栏的通计 49,732,204。](../assets/example-trade.png)
 
@@ -763,7 +763,7 @@ npx skills add zhuhao1231/research-skills --skill historical-source-extraction
 
 | 出处 | 位置 | 原书印的 | 改用 | 依据 |
 |---|---|---:|---:|---|
-| 外国貿易月表 1928 年 7 月，104 页 | 輸出，神戸，関東州 | 1,307,582 | 13,017,582 | 行合计、列合计都少 11,710,000 |
+| 外国貿易月表 1928 年 7 月，104 页 | 輸出，神戸，関東州 | 1,307,582 | 13,017,582 | 这一栏比印刷的通计少 11,710,000，这一格补回漏掉的一位，正好补足 |
 
 最后对照设计时写下的标准，一条条都做到了，项目就完成了。小任务不需要这么多，一张表加几句说明就够。
 
@@ -1090,7 +1090,7 @@ AI に画像を見せるのは、二つの場合です。版面がはっきり�
 
 **差の大きさが原因を教えます。** ちょうど一行分なら、その行の抜けか重複。十倍、百倍なら単位。隣り合う二行で正負が逆なら、ずれ。毎年同じ差なら、差が始まった年だけを調べます。
 
-**直すのは、根拠が二つあるときだけです。** 下の表では、一つの列の和が印刷された通計より 11,710,000 少なく、行の合計も同じだけ違います。どちらも赤枠のセルを指しています。1,307,582 は 13,017,582 の誤植で、一桁落ちています。印刷された数値は残し、訂正を別に記します。
+**直すのは、根拠が二つあるときだけです。** 下の表では、右端の「關東州」の列の和が、印刷された通計より 11,710,000 少なく、どれか一つの数値が誤っています。赤枠の 1,307,582 に抜けた一桁を補うと 13,017,582 になり、差がちょうど埋まります。この列のほかの数値では、そうなりません。左の「合計」は支那の各部だけの和で、関東州を含まないため、行の合計からはこの誤りが分かりません。印刷された数値は残し、訂正を別に記します。
 
 ![港と地域別の貿易表。赤枠は誤植の 1,307,582、青枠はその列の通計 49,732,204。](../assets/example-trade.png)
 
@@ -1169,7 +1169,7 @@ AI に画像を見せるのは、二つの場合です。版面がはっきり�
 
 | 出典 | 位置 | 印刷 | 採用 | 根拠 |
 |---|---|---:|---:|---|
-| 外国貿易月表 1928年7月、104ページ | 輸出、神戸、関東州 | 1,307,582 | 13,017,582 | 行の合計も列の合計も11,710,000少ない |
+| 外国貿易月表 1928年7月、104ページ | 輸出、神戸、関東州 | 1,307,582 | 13,017,582 | この列は印刷された通計より11,710,000少なく、このセルの抜けた一桁を補うとちょうど埋まる |
 
 最後に、設計で書いた条件に戻ります。すべて満たしていれば完了です。小さな作業なら、表一つと短い説明で足ります。
 
