@@ -9,7 +9,7 @@ A check points to places worth looking at. It does not decide, and silence does 
 **Within one table**
 
 - Rows and columns against the printed totals, up to the grand total. If the row and the column of one cell are off by the same amount, that cell is wrong and the sums give its value.
-- When several cells are doubtful, solve the table as a whole: among the readings at hand, take the set that satisfies the most printed sums.
+- When several cells are doubtful, solve the table as a whole: among the readings at hand, take the set that satisfies the most printed sums. A wrong set can close as well, so this only shows which cells to look at on the page.
 - Unit price, average, share and other fixed relations between two columns.
 - A printed total can be misread or misprinted too. First establish whether the listed items are complete, how figures were rounded, and in what unit. A total computed from the items cannot confirm the items.
 

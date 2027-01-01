@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research knowledge base"
+  short_description: "Arrange, read, search and cite research material"
+  default_prompt: "Use $research-knowledge-base to set up one place for my sources and one for my notes."

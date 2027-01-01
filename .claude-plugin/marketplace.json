@@ -1,6 +1,6 @@
 {
-  "name": "history-research-skills",
-  "description": "Skills for historical research",
+  "name": "research-skills",
+  "description": "Skills for research: turning historical sources into data, and keeping a research knowledge base",
   "owner": {
     "name": "Hao Zhu (朱浩)"
   },
@@ -9,8 +9,19 @@
       "name": "historical-source-extraction",
       "source": "./",
       "description": "Turn printed historical sources into checked data, from project design to delivery, with every figure and event traced to its page",
-      "version": "0.1.0",
-      "license": "MIT"
+      "version": "0.2.0",
+      "license": "MIT",
+      "strict": false,
+      "skills": ["./skills/historical-source-extraction"]
+    },
+    {
+      "name": "research-knowledge-base",
+      "source": "./",
+      "description": "Keep, read, search and cite research material on your own computer: set up folders, summarise and take notes, find sources, check citations",
+      "version": "0.2.0",
+      "license": "MIT",
+      "strict": false,
+      "skills": ["./skills/research-knowledge-base"]
     }
   ]
 }

@@ -16,6 +16,8 @@ For a few volumes, look at them. For many, let a program sort the pages and chec
 
 Find the frame, the printed lines, the columns and the start of each entry from the image, give each cell its box on the scan, and only then read. This keeps two questions apart: is something there, and what does it say.
 
+- **Lines, ink, white space and printed labels decide the cells. OCR boxes do not.** In a grid inferred from boxes, a missed box leaves no gap and its neighbours close up. In a grid taken from the page, the cell stays empty and can be seen.
+- If the page does not show where the cells are, do not force a grid. Read the whole block from the image: [reading.md](reading.md).
 - **Attach every reading to the image and its box.** After a page is cut again, match old and new boxes by overlap. Row numbers change; positions do not. So nothing has to be read twice because the layout was improved.
 - Editions of one form differ in settings such as line positions and column width. Keep one program and a table of settings.
 - When one side of a spread is damaged, borrow the line positions of the other.

@@ -17,9 +17,8 @@ In all three, every cell holds a value that really is printed somewhere, and row
 | A continued block (同上, 續) joined to the wrong parent | Units; a parent already closed by its total | Unique numbering, complete months | Join physically adjacent blocks only, and only to a parent not yet closed |
 | Several notices on one page, names running into the next | A first name that is not in its list; printed "and N others" | Row count | Read up to the next heading, including second columns and following pages |
 | A directory prints the parent once, and the entries after it carry no name | The number of branches printed in the head-office row; branches the home prefecture says lie elsewhere | Row count; every row looks complete | An unnamed entry belongs to the last name printed before it, in reading order. Carry that name over a page break only if the list continues |
-| Name and address, or name and number, boxed at slightly different heights | Address in another town or prefecture than the heading; numbers out of sequence | Row count | Match boxes by printed column or row, not by the nearest height |
+| Name and address, or name and number, boxed at slightly different heights | Address in another town or prefecture than the heading; numbers out of sequence | Row count | Put each box into the cell that was cut, and do not pair boxes by the nearest height |
 | A ditto mark resolved within the wrong group | Unit price; the printed column above | Counts | Follow the printed column upwards, across item boundaries if the print does |
-
 | A heading or parent carried past the end of its group: over a missing page, into the next prefecture or class | A group far larger than its neighbours | Row count | End it at the next heading and at a missing page |
 | Digits lost because a character range left out 〇 | 五〇、〇〇〇 becoming 5 | Counts | Treat 〇, ○ and 零 as digits |
 

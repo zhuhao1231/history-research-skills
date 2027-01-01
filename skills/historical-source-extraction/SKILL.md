@@ -5,7 +5,7 @@ license: MIT (see LICENSE.txt)
 compatibility: The instructions need no installation. The scripts need Python 3.9 or later and a few packages, listed at the top of each script. OCR engines are installed separately.
 metadata:
   author: "Hao Zhu (朱浩)"
-  version: "0.1.0"
+  version: "0.2.0"
 ---
 
 # Extracting data from historical sources
@@ -24,19 +24,19 @@ Write to the user in their own language. Keep source terms in the original scrip
 
 ## The whole job
 
-| Step | Work | Done when |
-|---|---|---|
-| 1. Design | What the data are for, what one row is, which fields, which volumes, completion criteria | The empty finished table exists, and the criteria are written down |
-| 2. Inventory | Type of every page; every table or section with its first and last page; expected entries and fields | Each printed page is accounted for, including missing, repeated and advertising pages |
-| 3. Trial | One real page of each layout, from scan to finished table; compare a few ways of reading | The way of reading is chosen on results, not on reputation |
-| 4. Layout | Cut into rows, columns, entries; give each cell its position on the page | Every entry has a place, before any text is trusted |
-| 5. Reading | OCR or image reading; then only what is still missing or doubtful | Every cell has a reading or a reason why not |
-| 6. Assembly | One program puts all readings in place, resolves ditto marks, units and names | Every reading is used, replaced or listed as unplaced |
-| 7. Cross-checks | Within the page, across pages, years and sources | Every difference is explained, corrected or recorded as the book's own |
-| 8. Linking | The same firm, person, place or item over years and sources | Links rest on more than the name; open cases are listed |
-| 9. Delivery | Tables, sources, corrections, gaps, data note | Someone outside the project can use it, and the criteria of step 1 are met |
+| Step | Work | Done when | Read (in `references/`) |
+|---|---|---|---|
+| 1. Design | What the data are for, what one row is, which fields, which volumes, completion criteria | The empty finished table exists, and the criteria are written down |  |
+| 2. Inventory | Type of every page; every table or section with its first and last page; expected entries and fields | Each printed page is accounted for, including missing, repeated and advertising pages | [ruled-tables](references/ruled-tables.md) |
+| 3. Trial | One real page of each layout, from scan to finished table; compare a few ways of reading | The way of reading is chosen on results, not on reputation | [ndl](references/ndl.md) |
+| 4. Layout | Cut into rows, columns, entries; give each cell its position on the page | Every entry has a place, before any text is trusted | [ruled-tables](references/ruled-tables.md) |
+| 5. Reading | OCR or image reading; then only what is still missing or doubtful | Every cell has a reading or a reason why not | [reading](references/reading.md) |
+| 6. Assembly | One program puts all readings in place, resolves ditto marks, units and names | Every reading is used, replaced or listed as unplaced | [position-integrity](references/position-integrity.md), [linking-sources](references/linking-sources.md), [text-sources](references/text-sources.md) |
+| 7. Cross-checks | Within the page, across pages, years and sources | Every difference is explained, corrected or recorded as the book's own | [verification](references/verification.md) |
+| 8. Linking | The same firm, person, place or item over years and sources | Links rest on more than the name; open cases are listed | [linking-sources](references/linking-sources.md) |
+| 9. Delivery | Tables, sources, corrections, gaps, data note | Someone outside the project can use it, and the criteria of step 1 are met | [deliverables](references/deliverables.md) |
 
-Steps overlap. When a check fails, go back to the step that caused it, repair that step for all the data, and continue.
+Any step can be done on its own. If the user brings existing data to be checked, start at step 7. When a check fails, go back to the step that caused it, repair that step for all the data, and continue.
 
 **Organise by layout, not by book.** Volumes printed the same way share one method; differences between editions are settings of it. Deliver one group of volumes completely before the next is polished.
 
@@ -47,9 +47,10 @@ Steps overlap. When a check fails, go back to the step that caused it, repair th
 - **Take the list from the book, not from what was read.** Follow each table until the next page is clearly a different one. If every volume lacks the same page, comparing volumes will not show it. Template: [assets/inventory.csv](assets/inventory.csv). How to go through the pages of a large source: [references/ruled-tables.md](references/ruled-tables.md).
 - **Copy the explanatory notes** (凡例): units, coverage, threshold for inclusion, date of the survey, meaning of marks. They change between editions.
 - **Note what the source can prove about itself:** totals, running numbers, figures printed twice, a contents list in the same order as the text.
-- **Look for readings that already exist:** text supplied by the library, published datasets, an earlier transcription.
+- **Look for readings that already exist:** published datasets, an earlier transcription, text supplied by the library. A library's machine-read text is for finding pages and for comparison, not for building the table: [references/ndl.md](references/ndl.md).
+- **If the scans are inside a PDF,** export them unchanged with `pdfimages -all` (poppler). Rendering the page again changes the pixels.
 - **Keep one list of names** ([assets/names.csv](assets/names.csv)) that maps each printed form to one item, place or firm. Add new forms there, so that they do not turn into new series.
-- If characters are under about 20 px tall (`scripts/read_preflight.py`), find a sharper scan. Enlarging adds nothing.
+- If characters are under about 20 px tall (`scripts/read_preflight.py`), find a sharper scan. Enlarging adds nothing. The script measures height only, so look at one crop for blur and stains.
 
 ## 4–5. Layout and reading
 
@@ -60,15 +61,17 @@ Read the largest unit that comes back complete: a page, a table, a band. Cut sma
 | Ordinary table or horizontal text | Whole-page OCR, or read the image |
 | Ruled table in which cells are dropped | Cut along the printed lines: [references/ruled-tables.md](references/ruled-tables.md) |
 | Vertical directory without lines between entries | Cut around the characters, `scripts/column_cut.py`: same reference |
-| Text that already has coordinates | Rebuild rows and columns: [references/ndl.md](references/ndl.md) |
+| Unclear layout in which rows and columns cannot be fixed | Do not force a grid. Read the whole block from the image: [references/reading.md](references/reading.md) |
 | Notices, reports, minutes | One row per event: [references/text-sources.md](references/text-sources.md) |
 
-**When OCR is not enough,** go in this order: group the failures and find their cause; use readings already at hand; change the crop; add an engine that fails differently; take the value from a second place in the source; read the image. Details, and how to give images to models or agents: [references/reading.md](references/reading.md).
+**Fix rows and columns from the page itself:** printed lines, ink, white space, printed row names and numbers. Do not infer them from the boxes that OCR returns. A missed box leaves no gap, the pieces after it slip into other rows, and the totals may still agree. Put text that comes with positions into cells that are already fixed.
+
+**When OCR is not enough,** go in this order: group the failures and find their cause; use readings already at hand; change the crop; add an engine that fails differently; take the value from a second place in the source; read the image. Training a recogniser comes last, if too many cells of one kind are still left. For reading images, give the model one whole printed block and a goal, leave the way to it, and let it enter and check what it read. Details: [references/reading.md](references/reading.md).
 
 ## 6. Putting the table together
 
 - **One entrance.** Every reading, from any engine, person or older dataset, goes through one program that settles place, period, unit and name.
-- **Position first.** A reading belongs to a place on the scan, not to a row number, which changes when a page is cut again.
+- **Position first.** A reading belongs to a place on the scan, not to a row number, which changes when a page is cut again. What a model read from an image goes in by the printed row name and column heading.
 - **Choose by evidence:** certain position, clear print, agreement between independent readings, the source's own sums. The newest reading is not better for being new. When a block has several readings, prefer one whole block to a mixture.
 - **Keep readings, corrections and results apart.** What is printed is stored once and never overwritten. Corrections are a list with the reason and source. The table is computed from both.
 - **Resolve ditto marks and keep the original.** Follow the printed column, and stop at a missing page.
@@ -107,13 +110,12 @@ Do not read again because a sum is off, let one model vote several times, or reb
 
 | Script | Use |
 |---|---|
-| `pdf_extract.py`, `pdf_render.py` | Export the scans inside a PDF; render a page or part of one |
 | `read_preflight.py` | Measure character height |
 | `grid_cut.py`, `column_cut.py` | Cut along printed lines; cut vertical columns that have no lines between them |
 | `ink_ledger.py` | Find ink that OCR skipped |
 | `ndlocr_blocks.py`, `ndlocr_batch.py` | NDLOCR-Lite on pages and blocks, or on many small crops (local) |
 | `paddle_vl.py` | PaddleOCR-VL, hosted (sends images to Baidu; needs an account) |
-| `ndl_harvest.py` | Download text and coordinates from NDL's Next Digital Library |
+| `ndl_harvest.py` | List items and download their machine-read text from NDL's Next Digital Library |
 | `deliverable_audit.py` | Check a finished table |
 
 `--help` explains each. Ask the user before sending images to an outside service or starting a large download.

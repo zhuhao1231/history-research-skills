@@ -17,13 +17,13 @@ Then count the failures by volume, layout, column, page direction and engine. A 
 
 ## Then go on in this order
 
-1. **Use what is there.** Other readings of the same place, the library's text, a reprint. Match them by position on the scan. When a setting such as rotation or resolution was wrong, also redo the pages read before it was corrected.
+1. **Use what is there.** Other readings of the same place, the library's text, a reprint, matched by position on the scan. First see whether the value was read but never entered the table. When a setting such as rotation or resolution was wrong, also redo the pages read before it was corrected.
 2. **Prepare the image better.** Turn sideways pages. Even out a dark or stained background. Remove remains of printed lines at the edge of a crop. Close wide gaps between characters (支　　那, 田 中 館), or the middle ones are silently lost. Read small double lines separately, right one first. Give small crops a white border.
-3. **Change the size of the crop.** The best size differs by field. Long names often read better in a whole band, short numbers cell by cell. Test on pages with known answers. Crop whole units: a fragment is read as something unrelated.
+3. **Change the size of the crop.** The best size differs by field. Long names often read better in a whole band, short numbers cell by cell. Test on pages with known answers. Crop whole units: a fragment is read as something unrelated. This is about OCR engines. A vision model gets a whole block.
 4. **Add an engine that fails differently.** Agreement counts when the two differ in model and in crop. Two engines from the same family, or the same model twice, make the same mistakes.
 5. **Take the value from elsewhere in the source.** Next year's reprint, the difference of two running totals, a second table, a contents list, a duplicate photograph. Mark the cell.
-6. **For many cells of one kind, adapt a recogniser.** With several thousand cells already verified, fine-tuning a small open model can pay off, for example for vertical Chinese numerals. Keep whole pages aside for the final test.
-7. **Read the image.** See below.
+6. **Read the image.** See below.
+7. **Train a recogniser** only if many cells of one kind are still left, too many to look at, and several thousand are already verified. Fine-tuning a small open model can then pay off, for example for vertical Chinese numerals. Keep whole pages aside for the final test.
 8. **Stop** when another round adds nothing. Record the cell as unreadable, with the reason.
 
 Known weak points:
@@ -36,39 +36,35 @@ Known weak points:
 
 ## Giving images to models or agents
 
-Current models can find a table on a page, crop it, use the context and notice a wrong question. Give them the problem and the material, and leave the way to them. For a few cells, look yourself. For many:
+For a block whose layout is too unclear to cut, and for what the steps above leave open. Values that were read but misplaced are repaired in the assembly; values that follow from sums or a reprint are taken from there.
 
-1. **Collect.** Only cells that the steps above leave open. Group them by page and layout, so that one image answers many.
-2. **Try a few.** Take one task per layout, including a hard page, all the way into the finished table. This shows whether the question, the format and the reader are right.
-3. **Send in batches** sized by the number of images a reader handles well. Tasks that do not depend on each other can run at the same time, each with its own answer file.
-4. **Take in by program.** The answer goes in at its printed position, beside the other readings. A gap is closed when it is gone from the rebuilt table.
-5. **Settle conflicts by evidence.** Let the source's own sums, the neighbouring years or a second kind of reader decide. Only what remains goes to the user, with the image.
-6. **Sample.** Take pages that nobody marked as doubtful, and read them without showing the earlier values. This is the only way to learn about errors that no check points to.
+**One whole printed block, and one reader who finishes it.**
 
-What a task needs:
-
-- the problem, the image or its address, how to open the project, and where the answer goes;
-- the unit to copy: a whole printed block with headings, row labels and total. A question about one cell easily gets the neighbouring row;
-- the direction of reading, and an anchor line: volume, page, title;
-- "copy what is printed": zero, blank, dash, 同上 and unreadable told apart, a best reading plus alternatives where unclear.
-
-Do not include the expected total, the doubtful value or earlier readings: a reader who sees them makes the numbers fit. Checks are done afterwards by program.
-
-A capable model needs no more than this. For a weaker or cheaper one, cut the images to its size, fix the output format, start a new session for each batch, and test it on a hard page first. Do not rely on any model's own statement of confidence.
+- **Unit.** A block with its title, headings, row names and total. Never a single cell or row: the answer is then easily the value of the neighbouring row, and nothing shows it.
+- **The task says** what the goal is, where the images and the project are, and what counts as finished. The reader decides where to look, how to crop and which neighbouring pages to open, and may answer that the question is wrong.
+- **Leave out** crop positions computed in advance and internal row numbers, because an error there makes a good reading useless. Leave out old values, expected totals and the size of the gap, because a reader who sees them makes the numbers fit.
+- **The reader also enters and checks.** Read from the image first, then place the values by printed row name and column heading, rebuild the table, and compare. The work is finished when the gap is gone from the rebuilt table, not when an answer file exists.
+- **Check against something outside the block:** the neighbouring period, a reprint, a second table. Readers sometimes change a digit until a row adds up, so a sum that closes within the block proves little.
+- **Stop.** Do not send the same page to the same kind of reader again. Look for a sharper image or other evidence. If the book itself is wrong, record that. What remains goes to the user, with the image.
 
 Example of a task:
 
 ```text
-Read the table on this page and write it to answers/vol12_p045.csv.
-Image: scans/vol12/p045.jpg (left page only)
-Vertical text, right to left. One entry per column; 11 fields from top to bottom.
-Copy every column between the right frame and the left frame, with the printed heading of each field.
-同 stays 同. Use [blank], [dash] and [?] for a blank, a printed dash and an unreadable character;
-where a character is unclear, give the best reading and add others in the column "alternatives".
-Do not correct or complete anything. Note anything unusual about the page at the end.
+Goal: fill in the entries missing from volume 12, page 45, left half, so that the page is complete in the data table.
+Material: scans/vol12/ has the images of this volume. The table and the program that builds it are in project/. Read the notes there first.
+Copy what is printed. Do not correct or complete anything. Where to look and how to crop is up to you.
+If the question is wrong, or the book itself has an error, say so.
+Finished when: the rebuilt table has no gap on this page, and the page has been compared with the years before and after. At the end, say what is left and why.
 ```
 
-**Using the answers.** Image readings, OCR and inference are recorded as different kinds, and none wins automatically: people and models skip rows too. "Not printed" needs a block that was read to its end. When a reading contradicts a good outside source, look at the page again before deciding that the outside source is wrong.
+**Reading apart from entering** is worth it only for very large amounts, or when a cheaper model reads. Then:
+
+- take one real answer all the way into the table before sending the rest. Most failures are not misreadings but answers that fit no place in the table;
+- ask for the printed row names and headings with every value, and tell zero, blank, dash, 同上 and unreadable apart;
+- after each batch, count the cells that went in, and list those that did not, with the reason. Do not send more until they match;
+- tasks that do not depend on each other can run at the same time.
+
+**Afterwards.** Image readings, OCR and inference are recorded as different kinds, and none wins automatically. "Not printed" needs a block that was read to its end. Compare some pages that nobody marked as doubtful with the image, because no check points to the errors there. When a reading contradicts a good outside source, look at the page again before deciding that the outside source is wrong.
 
 ## Engines
 
@@ -80,6 +76,6 @@ Do not correct or complete anything. Note anything unusual about the page at the
 
 Checked in December 2026; look at the official pages before relying on them. The ranking changes with the material and with each new version, so compare on your own pages: several pages, several crop sizes, scored against answers read from the image.
 
-For numbers in many small cells, a numbered contact sheet works well: paste 20 to 30 crops with printed numbers onto one page, switch layout analysis off, and match the answers by number. `paddle_vl.py read --orient` turns pages first; `paddle_vl.py sideways` lists pages that were probably read lying down.
+For an OCR engine reading numbers in many small cells that are already cut, a numbered contact sheet works well: paste 20 to 30 crops with printed numbers onto one page, switch layout analysis off, and match the answers by number. `paddle_vl.py read --orient` turns pages first; `paddle_vl.py sideways` lists pages that were probably read lying down.
 
 Before sending images to a hosted service, check that you may pass them on. Never send an address that contains a login or session.

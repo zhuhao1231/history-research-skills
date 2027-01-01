@@ -1,18 +1,19 @@
 #!/usr/bin/env python3
-"""Download the bibliographic data, full text with coordinates and layout text of items in the
-National Diet Library's Next Digital Library (lab.ndl.go.jp).
+"""List items of the National Diet Library's Next Digital Library (lab.ndl.go.jp) and download
+their machine-read text, to find the pages you need and to compare with your own reading.
 
     python3 ndl_harvest.py list --keyword 銀行総覧 --out ndl/
     python3 ndl_harvest.py download --out ndl/ --pid 986296
     python3 ndl_harvest.py all --keyword 銀行総覧 --out ndl/ --limit 5
 
   list      search by keyword and write manifest.csv (PID, volume, era year and Western year)
-  download  for each PID: meta.json, fulltext.json.gz (text and coordinates per frame), layout.zip
+  download  for each PID: meta.json and fulltext.json.gz (text per frame)
   all       both
 
 Before use, read NDL's conditions: https://lab.ndl.go.jp/service/tsugidigi/ . When checked in
 December 2026 they allowed use of the API without application, except for use that is both
-commercial and continuous. The OCR text was made by machine for searching and contains errors.
+commercial and continuous. The text was made by machine for searching and contains many errors:
+do not build a table from it.
 
 One request at a time, about 4 seconds apart, with longer waits after 429 or 5xx. Do not run
 several copies at once. Finished items are skipped, so it can be stopped and resumed. Fetch
@@ -232,7 +233,6 @@ def download_one(session: requests.Session, out: Path, row: dict[str, str], over
     files = {
         "meta": d / "meta.json",
         "fulltext": d / "fulltext.json.gz",
-        "layout": d / "layout.zip",
     }
     if all(p.exists() and p.stat().st_size > 0 for p in files.values()) and not overwrite:
         return "downloaded"
@@ -248,14 +248,6 @@ def download_one(session: requests.Session, out: Path, row: dict[str, str], over
             json.dump(fulltext, g, ensure_ascii=False)
         os.replace(tmp, files["fulltext"])
         os.chmod(files["fulltext"], stat.S_IRUSR | stat.S_IWUSR)
-        polite_sleep()
-
-    if overwrite or not files["layout"].exists() or files["layout"].stat().st_size == 0:
-        blob = fetch(session, f"{API}/book/layouttext/{pid}").content
-        tmp = files["layout"].with_suffix(files["layout"].suffix + ".tmp")
-        tmp.write_bytes(blob)
-        os.replace(tmp, files["layout"])
-        os.chmod(files["layout"], stat.S_IRUSR | stat.S_IWUSR)
         polite_sleep()
 
     return "downloaded"
