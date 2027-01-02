@@ -25,4 +25,4 @@ If Python cannot connect to `dl.ndl.go.jp`, try `curl`.
 
 **Do not build the rows and columns from its boxes.** A missed box leaves no gap, names and numbers stand at slightly different heights, and on a tilted page one column falls apart into two. Values then end up in the wrong row, and row totals may still agree. Fix the cells from the page first: [ruled-tables.md](ruled-tables.md), [reading.md](reading.md).
 
-Frame number, IIIF `R` number and image order usually agree. The boxes in the text may refer to another image size than the IIIF image. Check the item's `info.json` before using one to find a place on the page.
+Frame number, IIIF `R` number and image order usually agree. The boxes in the text may refer to another image size than the IIIF image. Compare with the width and height in `https://dl.ndl.go.jp/api/iiif/{PID}/manifest.json` before using one to find a place on the page.

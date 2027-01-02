@@ -215,7 +215,7 @@ def write_receipt(output, receipt):
 
 
 def main():
-    p = argparse.ArgumentParser(description=__doc__)
+    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument('image', type=Path)
     p.add_argument('--max-field', type=int, nargs=2, metavar=('WIDTH', 'HEIGHT'), help='size of the largest field that must stay whole when cutting overlapping tiles')
     p.add_argument('--out', type=Path, required=True)

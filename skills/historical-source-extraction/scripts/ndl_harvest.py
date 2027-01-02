@@ -48,7 +48,7 @@ ERA_BASE = {"明治": 1867, "大正": 1911, "昭和": 1925, "平成": 1988, "令
 DELAY = 4.0
 JITTER = 1.0
 TIMEOUT = 90
-UA = "historical-source-extraction/0.1 (research use)"
+UA = "historical-source-extraction/0.2 (research use)"
 CONN_BACKOFFS = (2, 5, 10)
 HTTP_BACKOFFS = (30, 60, 120)
 
@@ -185,7 +185,7 @@ def phase_list(session: requests.Session, out: Path, keyword: str, title_re: re.
     rows = sorted(
         rows_by_pid.values(),
         key=lambda r: (
-            int(r["western_year"] or 9999),
+            int(r["western_year"] or r["publishyear"] or 9999),
             int(r["month"] or 99),
             int(r["pid"] or 0),
         ),

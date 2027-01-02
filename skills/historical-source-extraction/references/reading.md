@@ -70,7 +70,7 @@ Finished when: the rebuilt table has no gap on this page, and the page has been 
 
 | | Runs | Notes |
 |---|---|---|
-| [NDLOCR-Lite](https://github.com/ndl-lab/ndlocr-lite) | On your computer, no GPU | By the National Diet Library, for printed Japanese material. CC BY 4.0; the bundled layout model has its own terms. The command line needs Python 3.10 or later |
+| [NDLOCR-Lite](https://github.com/ndl-lab/ndlocr-lite) | On your computer, no GPU | By the National Diet Library, for printed Japanese material. CC BY 4.0; the bundled layout model has its own terms. Needs Python 3.11 or later; the first run downloads the models (about 160 MB) |
 | [PaddleOCR-VL](https://www.paddleocr.ai/) | Hosted by Baidu, or on your computer | The hosted service needs an account and token and has a daily page quota. `paddleocr doc_parser` runs it locally |
 | Vision models | Hosted | Doubtful cells, unclear layouts, and pages no OCR engine manages |
 

@@ -209,6 +209,8 @@ def cmd_crop(args):
     grid = json.loads(Path(args.grid).read_text())
     g = rotate(load_gray(args.image), grid['angle'])
     band_ids = [int(x) for x in args.bands.split(',')]
+    if max(band_ids) >= len(grid['bands']):
+        raise SystemExit(f"the page has {len(grid['bands'])} bands (0 to {len(grid['bands']) - 1}); look at the overlay")
     xs = group_lines(grid, band_ids)
     m = args.margin
     groups = [(xa, xb) for xa, xb in zip(xs, xs[1:]) if xb - xa >= 2 * m + 10]

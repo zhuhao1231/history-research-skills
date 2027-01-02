@@ -75,7 +75,7 @@ Boxes are left, top, right, bottom in page pixels, also in the results. `--max-f
 `scripts/ink_ledger.py` compares the ink on the page with the recognised lines. Every blob of print should fall in one cell and under one line.
 
 ```bash
-python3 scripts/ink_ledger.py check PAGE --lines OCR.json [--units UNITS.png] --overlay check.jpg
+python3 scripts/ink_ledger.py check PAGE --lines whole.json [--units UNITS.png] --overlay check.jpg
 ```
 
 | Finding | Meaning |

@@ -7,7 +7,8 @@ read correctly.
     python3 ink_ledger.py check PAGE.jpg --lines OCR.json [--units UNITS.png] [--overlay OUT.jpg] [--json OUT.json]
 
 --lines   recognised line boxes in page pixels: NDLOCR-Lite XML (LINE elements) or JSON, the
-          coordjson of NDL's Next Digital Library, or a JSON list of {x, y, w, h, text}.
+          coordjson of NDL's Next Digital Library, the output of ndlocr_blocks.py, or a JSON
+          list of {x, y, w, h, text}.
 --units   optional 16-bit PNG the size of the page: 0 outside, 1..n for each cell or entry.
           Your own layout script makes it.
 
@@ -52,6 +53,8 @@ def load_lines(path: Path) -> list[dict]:
                         'text': unescape(a.get('STRING', ''))})
         return out
     data = json.loads(raw)
+    if isinstance(data, dict) and 'tiles' in data:         # written by ndlocr_blocks.py
+        return block_lines(data['tiles'])
     items = data.get('coordjson', data) if isinstance(data, dict) else data
     if isinstance(items, str):
         items = json.loads(items)
@@ -69,6 +72,28 @@ def load_lines(path: Path) -> list[dict]:
         out.append({'x': min(xs), 'y': min(ys), 'w': max(xs) - min(xs), 'h': max(ys) - min(ys),
                     'text': it.get('text') or it.get('contents') or ''})
     return out
+
+
+def block_lines(tiles: list[dict]) -> list[dict]:
+    """Lines from ndlocr_blocks.py. Where tiles overlap, a line read in two of them counts once:
+    the longer reading stays."""
+    found = []
+    for n, tile in enumerate(tiles):
+        for r in tile['readings']:
+            xs, ys = zip(*r['boundingBox'])
+            found.append((n, {'x': min(xs), 'y': min(ys), 'w': max(xs) - min(xs), 'h': max(ys) - min(ys),
+                              'text': r.get('text') or ''}))
+    found.sort(key=lambda f: -f[1]['w'] * f[1]['h'])
+    kept = []
+    for n, a in found:
+        for m, b in kept:
+            w = min(a['x'] + a['w'], b['x'] + b['w']) - max(a['x'], b['x'])
+            h = min(a['y'] + a['h'], b['y'] + b['h']) - max(a['y'], b['y'])
+            if m != n and w > 0 and h > 0 and 2 * w * h > a['w'] * a['h']:
+                break
+        else:
+            kept.append((n, a))
+    return [a for _, a in kept]
 
 
 # ---------- ink ----------

@@ -35,7 +35,7 @@ def cum_like(values, slack=2, ratio=4):
 
 
 def main():
-    ap = argparse.ArgumentParser()
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     for a in ('csv', 'period', 'value'): ap.add_argument('--' + a, required=True)
     for a in ('series', 'group', 'qty', 'unit', 'source', 'prev'): ap.add_argument('--' + a)
     ap.add_argument('--out', default='deliverable_audit'); ap.add_argument('--min-value', type=float, default=1000)

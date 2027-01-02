@@ -286,7 +286,7 @@ Use whatever the source offers:
 
 **First find out which figure is wrong, and correct it only with evidence.** When a sum does not agree, one of the items may be wrong, or the total itself may be misprinted.
 
-The tables below give exports from each port to Kwantung (關東州) in 1928, always counted from January. In the table for January to June (2), the ports add up to 38,022,204, but the printed total is 49,732,204, a difference of 11,710,000. Picture 2 alone cannot decide which figure is wrong. The evidence lies outside this column.
+The tables below give exports from each port to Kwantung (關東州) in 1928, always counted from January. This table runs one month behind the cover, so the July issue has January to June. In the table for January to June (2), the ports add up to 38,022,204, but the printed total is 49,732,204, a difference of 11,710,000. Picture 2 alone cannot decide which figure is wrong. The evidence lies outside this column.
 
 ![The Kwantung column of one trade table in three successive issues, and the table by commodity. Red frame: the misprinted figure for Kobe, 1,307,582. Blue frames: Kobe in the issues before and after. Green frames: the same total, 49,732,204, in two tables.](../assets/example-trade.png)
 
@@ -384,7 +384,7 @@ One row of the list of corrections:
 
 | Source | Cell | Printed | Used | Evidence |
 |---|---|---:|---:|---|
-| 外国貿易月表, July 1928 issue, p. 104 | January to June, exports, 神戸, 関東州 | 1,307,582 | 13,017,582 | Kobe already had 9,789,606 for January to May, and a running total should not fall. The commodity table on p. 101 confirms the column total. The total less the other ports gives exactly the figure used |
+| 外国貿易月表, July 1928 issue, p. 104 | January to June, exports, 神戸, 關東州 | 1,307,582 | 13,017,582 | Kobe already had 9,789,606 for January to May, and a running total should not fall. The commodity table on p. 101 confirms the column total. The total less the other ports gives exactly the figure used |
 
 Finally, go back to the criteria written down in the design. When each is met, the project is finished. A small job needs less: one table and a few lines are enough.
 
@@ -719,7 +719,7 @@ npx skills add zhuhao1231/research-skills --skill historical-source-extraction
 
 **先弄清错的是哪一个数，有证据才改。** 合计对不上，可能是某一项错了，也可能是合计自己印错了。
 
-下图是 1928 年各港对关东州的出口额，每一期都从 1 月累计起。1 至 6 月的表（2）里，各港相加是 38,022,204，印刷的合计是 49,732,204，差 11,710,000。只看图 2 定不了是哪个数错，证据要到这一栏以外去找。
+下图是 1928 年各港对关东州的出口额，每一期都从 1 月累计起。这张表比封面的月份晚一个月，7 月号登的是 1 至 6 月。1 至 6 月的表（2）里，各港相加是 38,022,204，印刷的合计是 49,732,204，差 11,710,000。只看图 2 定不了是哪个数错，证据要到这一栏以外去找。
 
 ![同一张贸易表连续三期中关东州的一栏，和同一册里按商品分的表。红框是印错的神户 1,307,582，蓝框是前后两期的神户，绿框是两张表里相同的合计 49,732,204。](../assets/example-trade.png)
 
@@ -817,7 +817,7 @@ npx skills add zhuhao1231/research-skills --skill historical-source-extraction
 
 | 出处 | 位置 | 原书印的 | 改用 | 依据 |
 |---|---|---:|---:|---|
-| 外国貿易月表 1928 年 7 月号，104 页 | 1 至 6 月累计，輸出，神戸，関東州 | 1,307,582 | 13,017,582 | 神户 1 至 5 月已有 9,789,606，累计数不应下降；101 页的商品表证明合计没有错；合计减去其他各港，正好是改用的数 |
+| 外国貿易月表 1928 年 7 月号，104 页 | 1 至 6 月累计，輸出，神戸，關東州 | 1,307,582 | 13,017,582 | 神户 1 至 5 月已有 9,789,606，累计数不应下降；101 页的商品表证明合计没有错；合计减去其他各港，正好是改用的数 |
 
 最后对照设计时写下的标准，一条条都做到了，项目就完成了。小任务不需要这么多，一张表加几句说明就够。
 
@@ -1152,7 +1152,7 @@ AI に画像を見せるのは、二つの場合です。版面がはっきり�
 
 **まず、どの数値が誤っているかを確かめ、根拠があるときだけ直します。** 合計が合わないとき、項目の一つが誤っていることも、合計そのものが誤植のこともあります。
 
-下の図は1928年の各港から關東州への輸出額で、どの号も1月からの累計です。1～6月の表（2）では、各港の和は 38,022,204 ですが、印刷された合計は 49,732,204 で、11,710,000 の差があります。図の2だけでは決められないので、根拠はこの列の外で探します。
+下の図は1928年の各港から關東州への輸出額で、どの号も1月からの累計です。この表は表紙の月より一か月遅れで、7月号には1～6月が載っています。1～6月の表（2）では、各港の和は 38,022,204 ですが、印刷された合計は 49,732,204 で、11,710,000 の差があります。図の2だけでは決められないので、根拠はこの列の外で探します。
 
 ![続く三号の同じ貿易表の關東州の列と、商品別の表。赤枠は誤植の神戸 1,307,582、青枠は前後の号の神戸、緑枠は二つの表で一致する合計 49,732,204。](../assets/example-trade.png)
 
