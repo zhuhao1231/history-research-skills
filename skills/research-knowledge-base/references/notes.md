@@ -38,12 +38,12 @@ John Snow, *On the Mode of Communication of Cholera*, 2nd ed. (London: John Chur
 >
 > **Main claims.**
 >
-> - The houses were mixed street by street, and the residents differed neither in condition nor in occupation. Most did not know which water they had. (pp. 74–75)
+> - The houses were mixed street by street, and the residents differed neither in condition nor in occupation. In most cases they did not know which water they had. (p. 75)
 > - In seven weeks there were 315 deaths per 10,000 houses supplied by Southwark and Vauxhall, 37 per 10,000 supplied by Lambeth, and 59 in the rest of London. (Table IX, p. 86)
 >
-> **Use for this question.** A clear early case of a natural comparison. Cite the argument for comparability (pp. 74–75) together with Table IX.
+> **Use for this question.** A clear early case of a natural comparison. Cite the argument for comparability (p. 75) together with Table IX.
 >
-> **Cautions.** *Snow's own:* in some districts served by one company only, the supply for the last three weeks was calculated from the first four (from p. 82). *Noticed while reading:* the rates count houses, not people, and the house counts are for 1853. That the two groups were alike is stated in these pages, not shown in a table.
+> **Cautions.** *Snow's own:* in some districts served by one company only, the supply for the last three weeks was calculated from the first four (p. 83). *Noticed while reading:* the rates count houses, not people, and the house counts are for 1853. That the two groups were alike is stated in these pages, not shown in a table.
 
 The last caution decides how the user may cite it, and a summary of the conclusion alone would have lost it.
 
@@ -51,7 +51,7 @@ The last caution decides how the user may cite it, and a summary of the conclusi
 
 Arrange by question, not source by source. For each question: what each one says, where they differ, on what grounds, on which page.
 
-- **Before calling it a disagreement, compare like with like.** Period, place, definition, sample and unit may differ. Snow himself gives two ratios for the same two companies: fourteen times in the first four weeks, and between eight and nine times over seven. They do not conflict, because they cover different periods.
+- **Before calling it a disagreement, compare like with like.** Period, place, definition, sample and unit may differ. Snow himself gives two ratios for the same two companies: fourteen times in the first four weeks (p. 80), and between eight and nine times over seven (p. 86). They do not conflict, because they cover different periods.
 - **Count evidence, not publications.** Two papers using the same data, or one quoting the other, are one basis.
 - Who is right is the user's call. Say what would have to be seen to settle it.
 

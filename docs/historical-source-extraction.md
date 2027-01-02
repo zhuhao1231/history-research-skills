@@ -240,11 +240,15 @@ They become several tables joined by a number. Here one firm gives three: the fi
 
 #### <a id="en-relations"></a>Lists of relations
 
-One row is one relation, with both ends: the name as printed, the place as printed, and the office it was matched to. Below, 自行 is the bank at the head of the list itself, and 同 stands sometimes for the place, sometimes for the bank. The three relations in blue frames are printed again from the other end. The two confirm each other, and for a network they count once.
+One row is one relation, with both ends: the name as printed, the place as printed, and the office it was matched to. Abbreviations are resolved by their position.
 
-![1: the correspondents of one bank branch, whose name is in the red frame. 2: the part ordered by place. Blue frames: three relations that are printed in both.](../assets/example-exchange.png)
+![1: the correspondents of the Tokyo branch of 加島銀行, whose name is in the red frame. 2: the part ordered by place. Blue frames: three relations that are printed in both.](../assets/example-exchange.png)
 
 <sub>Source: 東京銀行集会所 (ed.), <i>内外為替取組便覧</i> [Handbook of Domestic and Foreign Exchange Relations], 東京銀行集会所, 1906, [part by bank, p. 67](https://dl.ndl.go.jp/pid/800689/1/40) (1), [part by place, p. 6](https://dl.ndl.go.jp/pid/800689/1/49) (2).</sub>
+
+Picture 1 lists the correspondents of the Tokyo branch of the bank 加島銀行, so 自行 ("own bank") means 加島銀行. The ditto mark 同 depends on its position: in 同同南支店, to the left of 大阪自行本店, the first 同 stands for Osaka and the second for 自行.
+
+Picture 2 is ordered by place. The upper end of each line is the local office and the lower end its correspondent in Tokyo, as the [explanatory notes](https://dl.ndl.go.jp/pid/800689/1/2) of the book say. Here 自行 means the bank at the upper end of the same line, so 自行支店 in the blue frames is the Tokyo branch of 加島銀行. Its offices in 茨木, 池田 and 尼崎 appear in both pictures: each is one relation printed once from either end. The two confirm each other, and in a network they count once.
 
 - If several candidates remain, list them all. If only a branch is printed, do not replace it by the head office.
 - Not listed does not mean no relation. Look first at which places the book covers.
@@ -253,11 +257,13 @@ One row is one relation, with both ends: the name as printed, the place as print
 
 In running text, one row is one thing that happened to one party, with the wording that supports it. Contents lists and headlines often name only the first item, so read to the end of the text, into the next column or page.
 
-![Right: the start of a notice. Left: the next column. Red frames: five post offices that begin telegraph service. Blue frame: three telegraph stations closed the same day by another notice.](../assets/example-gazette.png)
+![Right: the start of notice 2615. Left: the next column. Red frames: five post offices that begin telegraph service. Blue frame: three telegraph agencies closed by notice 2616.](../assets/example-gazette.png)
 
 <sub>Source: <i>官報</i> [Official Gazette], No. 2631, 8 October 1935, p. 223, Ministry of Communications notices 2615 and 2616. [View the original](https://dl.ndl.go.jp/pid/2959110/1/2)</sub>
 
-The contents list names one office, the text has five. The next notice shows that three of them only took over an existing telegraph station. Reading the contents alone misses four, and reading the first notice alone counts three new places too many.
+Notice 2615 runs from the right part into the left one: five post offices begin telegraph service on 11 October (red frames). The contents list that the National Diet Library's website gives for this issue names only one of them, 内牧郵便局. Whoever reads only that list misses four.
+
+Then comes notice 2616: the telegraph agencies (電信取扱所) at 溝口, 下滝 and 仁豊野 close at the end of 10 October, and the post offices of the same names take over (blue frame). In these three places the service is not new, it only moves to another office. Reading the first notice alone gets this wrong.
 
 - Tell apart publication and effect, and plan, decision and execution.
 - Search with the words of the time, and apply the errata one by one.
@@ -270,7 +276,7 @@ Use whatever the source offers:
 |---|---|---|
 | Within a table | Row, column and grand totals; unit prices and ratios | Misreadings, swapped columns, missing rows |
 | Between periods | Running totals must not fall; start + openings − closings = end; last year's figure reprinted next year | Shifted rows, running totals taken as monthly, a missing year |
-| Within a directory | Printed number of entries, order of the contents list, number of branches given at the head office | Missed entries, wrong parents |
+| Within a directory | Printed number of entries, order of the contents list, number of branches stated in the book | Missed entries, wrong parents |
 | Between directories | Present before and after, absent in between | Entries not read |
 | Two sources | Both directions: in the source but not the data, in the data but not the source | Omissions, false entries, namesakes merged |
 | Two records of one event | Opening and closing, renaming and succession, relations printed from both ends | The missing half, wrong dates |
@@ -278,25 +284,40 @@ Use whatever the source offers:
 
 **The size of a difference hints at its cause.** Equal to one row: that row is missing or doubled. Ten or a hundred times: the unit. Two neighbouring rows with opposite signs: a shift. The same difference every year: look only at the year it began.
 
-**Correct only with two pieces of evidence.** Below, the figures in the last column, Kwantung, add up to 11,710,000 less than its printed total, so one of them is wrong. Put one lost digit back into the framed 1,307,582 and it becomes 13,017,582, which closes the gap exactly. No other figure in the column can do that. The Total column to the left covers China only and leaves Kwantung out, so the row totals cannot show this error. The printed figure is kept and the correction recorded beside it.
+**First find out which figure is wrong, and correct it only with evidence.** When a sum does not agree, one of the items may be wrong, or the total itself may be misprinted.
 
-![A trade table by port and region. Red frame: the misprinted 1,307,582. Blue frame: the printed column total, 49,732,204.](../assets/example-trade.png)
+The tables below give exports from each port to Kwantung (關東州) in 1928, always counted from January. In the table for January to June (2), the ports add up to 38,022,204, but the printed total is 49,732,204, a difference of 11,710,000. Picture 2 alone cannot decide which figure is wrong. The evidence lies outside this column.
 
-<sub>Source: 大蔵省 (ed.), <i>外国貿易月表</i> [Monthly Return of the Foreign Trade of Japan], July 1928, 大蔵省, p. 104, trade of each port with China, January to June. [View the original](https://dl.ndl.go.jp/pid/1143018/1/56)</sub>
+![The Kwantung column of one trade table in three successive issues, and the table by commodity. Red frame: the misprinted figure for Kobe, 1,307,582. Blue frames: Kobe in the issues before and after. Green frames: the same total, 49,732,204, in two tables.](../assets/example-trade.png)
 
-**A sum that agrees does not prove that all is well.** The directory below prints three branches of one bank on different pages, and the second carries no bank name. Given to the next bank, every row would still look complete. But the head office notes 管外支店三（大阪二、石川一）, three branches elsewhere, two in Osaka and one in Ishikawa, and the comparison shows the error.
+<sub>Source: 大蔵省 (ed.), <i>外国貿易月表</i> [Monthly Return of the Foreign Trade of Japan; catalogued as 日本外国貿易月表], 大蔵省, 1928, [June issue, p. 104](https://dl.ndl.go.jp/pid/1143009/1/54) (1), [July issue, p. 104](https://dl.ndl.go.jp/pid/1143018/1/56) (2), [August issue, p. 104](https://dl.ndl.go.jp/pid/1143027/1/54) (3), [July issue, p. 101](https://dl.ndl.go.jp/pid/1143018/1/54) (4).</sub>
 
-![Three details from a directory. 1: the note under the head office. 2: two branches in Osaka, the second without a bank name. 3: one branch in Ishikawa.](../assets/example-owada.png)
+- **The total is right.** Another table in the same issue, by commodity (4), gives the same total for exports to Kwantung, 49,732,204.
+- **The error is in Kobe.** A running total should not fall. Kobe already had 9,789,606 for January to May (1) and has 15,813,010 for January to July (3), but only 1,307,582 is printed for January to June. No other port falls.
+- **It should be 13,017,582.** The other ports add up to 36,714,622 (38,022,204 less 1,307,582), and the total less that sum gives this figure. It differs from the printed 1,307,582 by a single extra 1, and lies between the figures before and after.
+
+So one digit 1 was lost in printing. The printed figure is kept and the correction recorded beside it.
+
+**Every row can look complete and still belong to the wrong parent.** The directory below lists branches by prefecture and prints a bank's name only beside its first branch there. 大和田銀行 has two branches in Osaka (2). The second, 福島支店, has no bank name beside it and is easily given to the next bank, 高岡銀行, while every row still looks complete.
+
+![Three details from a directory. All red frames belong to 大和田銀行. 1: the note in the list of branches in Fukui. 2: two branches in Osaka, the second without a bank name. 3: one branch in Ishikawa.](../assets/example-owada.png)
 
 <sub>Source: 大蔵省銀行局 (ed.), <i>銀行総覧</i> [Directory of Banks], No. 32, 国光印刷, 1926, [p. 181](https://dl.ndl.go.jp/pid/986296/1/100) (1), [p. 277](https://dl.ndl.go.jp/pid/986296/1/148) (2), [p. 176](https://dl.ndl.go.jp/pid/986296/1/98) (3).</sub>
 
-**Data can pass every check and still be unfit for use as they stand.** Below are the yearbooks of two successive years. For 群馬 (Gunma), 神奈川 (Kanagawa) and 福井 (Fukui), the number of factories in 1922 (2) is exactly that of 1921 (1), and the prefectures still add up to the printed total. The note under the table (3) gives the reason: figures marked ＊ are those of 大正十年, 1921.
+Another entry in the book allows a check. The bank has its head office in Fukui. In the list of branches in Fukui, its last line reads 管外支店三（大阪二、石川一） (1): three branches outside the prefecture, two in Osaka and one in Ishikawa. Compared with the lists for Osaka (2) and Ishikawa (3), this shows that 福島支店 belongs to it as well.
 
-The figures for 1922 are on the right-hand page of the same table, grouped by number of workers (4). The groups for Gunma add up to 1,193, not 4,478. When every marked prefecture is replaced by the sum of its groups, the national total falls from 55,455 to 50,395, which is exactly the total of the groups on the right-hand page.
+**A figure can be copied correctly and still be unfit for use as it stands.** Below are the yearbooks of two successive years, with 群馬 (Gunma) in red frames and 埼玉 (Saitama) in blue for comparison. The number of factories in Gunma in 1922 (2) is 4,478, exactly that of 1921 (1). The note under the table (3) gives the reason: figures marked ＊ are those of 大正十年, 1921, and they also include some factories with fewer than five workers.
 
-![Factory tables of two successive years. 1: 1921. 2: 1922, with three prefectures in red frames identical to 1921. 3: the note under the table. 4: the right-hand page of the 1922 table, grouped by number of workers, with the same three prefectures in green frames.](../assets/example-yearbook.png)
+![Factory tables of two successive years, with Gunma in red frames and Saitama in blue. 1: 1921. 2: 1922, with ＊ beside Gunma. 3: the note under the table. 4: the right-hand page of the 1922 table, grouped by number of workers.](../assets/example-yearbook.png)
 
 <sub>Source: 内閣統計局 (ed.), <i>日本帝国統計年鑑</i> [Statistical Yearbook of the Empire of Japan], 東京統計協会, [No. 42, p. 120](https://dl.ndl.go.jp/pid/974431/1/77) (1), [No. 43, pp. 120–121](https://dl.ndl.go.jp/pid/974432/1/77) (2 to 4).</sub>
+
+The figure for 1922 can be worked out from the right-hand page (4). It groups the factories with five or more workers by size. It prints no names, only the numbers of the left-hand page, 11 for Gunma and 12 for Saitama:
+
+- **Gunma:** 484 + 339 + 155 + 154 + 47 + 11 + 3 = 1,193, not the 4,478 of the left-hand page.
+- **Saitama:** 777 + 486 + 69 + 41 + 38 + 10 + 2 = 1,423, the same as the total on the left-hand page, which shows that the calculation is right.
+
+So 1,193 is used for Gunma in 1922. The two years also differ in coverage. Saitama, too, goes from 3,031 to 1,423, and this must not be read as the loss of half its factories.
 
 Every difference ends with a conclusion: corrected, printed so in the book, a different definition, or not resolved. Repair the step that went wrong, not the data table, and then compare cell by cell with the last version. Also take some pages without any reported error and compare them with the image. Errors that no check points to are found only in this way.
 
@@ -326,13 +347,18 @@ Link the same firm, person or place over years and books, and give it one number
 - "No longer listed" is not "closed". It may only have fallen below the threshold.
 - From dated events, the state in each year can be computed. Mark what was printed for that year and what was inferred.
 
-Three examples, all from notices in the Official Gazette (官報):
+Two notices give an example. The post office 丹波市郵便局 stops mail delivery, telegraph and telephone at the end of 20 November 1925, and 天理教本部前郵便局 takes them over (1). From 21 November both offices have new names (2).
 
-| In the source | How to link |
-|---|---|
-| Mie Prefecture had two post offices named 上野, one in Iga and one in Kawage District. The second was renamed 伊勢上野 in 1924 | One name, two offices |
-| In November 1925 the office 丹波市 in Nara Prefecture stopped its telegraph service. The nearby office 天理教本部前 took it over, and was renamed 丹波市 the next day | The name stays, the office is another one |
-| One notice of 7 December 1905 renamed 330 city offices | The names change, the offices stay |
+![Two notices. 1: No. 1730, with 丹波市郵便局, which stops these services, in a red frame and 天理教本部前郵便局, which takes them over, in a blue one. 2: No. 1731, with the old and new names of both offices.](../assets/example-rename.png)
+
+<sub>Source: <i>官報</i> [Official Gazette], No. 3971, 18 November 1925, Ministry of Communications notices 1730 (1) and 1731 (2), [p. 435](https://dl.ndl.go.jp/pid/2956121/1/3), [p. 436](https://dl.ndl.go.jp/pid/2956121/1/4).</sub>
+
+| Until 20 November | From 21 November | How to link |
+|---|---|---|
+| 丹波市郵便局 | 丹波市本町郵便局 | The same office under a new name, without telegraph service |
+| 天理教本部前郵便局 | 丹波市郵便局 | The same office under a new name, now with the telegraph service |
+
+The name 丹波市郵便局 exists before and after, but it stands for two different offices. Linking by name alone would make them one.
 
 ### <a id="en-delivery"></a>9. Delivery
 
@@ -349,15 +375,16 @@ A few rows of a table for research:
 
 | Year | Prefecture | Factories | Source | Note |
 |---|---|---:|---|---|
-| 1921 | 群馬 | 4,478 | Yearbook No. 42, p. 120 | |
-| 1922 | 群馬 | 1,193 | Yearbook No. 43, p. 121 | The 4,478 printed on p. 120 is the figure for 1921. This is the sum of the groups on p. 121 |
-| 1922 | 埼玉 | 1,423 | Yearbook No. 43, p. 120 | |
+| 1921 | 群馬 | 4,478 | Yearbook No. 42, p. 120 | Includes some factories with fewer than five workers |
+| 1921 | 埼玉 | 3,031 | Yearbook No. 42, p. 120 | Includes some factories with fewer than five workers |
+| 1922 | 群馬 | 1,193 | Yearbook No. 43, p. 121 | Five or more workers. The 4,478 printed on p. 120 is the figure for 1921. This is the sum of the groups on p. 121 |
+| 1922 | 埼玉 | 1,423 | Yearbook No. 43, p. 120 | Five or more workers |
 
 One row of the list of corrections:
 
 | Source | Cell | Printed | Used | Evidence |
 |---|---|---:|---:|---|
-| 外国貿易月表, July 1928, p. 104 | Exports, 神戸, 関東州 | 1,307,582 | 13,017,582 | The column is 11,710,000 short of its printed total; one lost digit in this cell accounts for all of it |
+| 外国貿易月表, July 1928 issue, p. 104 | January to June, exports, 神戸, 関東州 | 1,307,582 | 13,017,582 | Kobe already had 9,789,606 for January to May, and a running total should not fall. The commodity table on p. 101 confirms the column total. The total less the other ports gives exactly the figure used |
 
 Finally, go back to the criteria written down in the design. When each is met, the project is finished. A small job needs less: one table and a few lines are enough.
 
@@ -646,24 +673,30 @@ npx skills add zhuhao1231/research-skills --skill historical-source-extraction
 
 #### <a id="zh-relations"></a>关系清单
 
-一行写一个关系，两端都要写明：印刷的名称、印刷的地名、对上的是哪一家。下图里「自行」是名单最上面的银行自己，「同」有时代表地名，有时代表银行。蓝框的三笔从另一端又印了一次，两处互相印证，作网络分析时只算一笔。
+一行写一个关系，两端都要写明：印刷的名称、印刷的地名、对上的是哪一家。省略的写法要按位置还原。
 
-![图 1 是一家银行支店的往来名单，红框是这家店的名称。图 2 按地方排列。蓝框是两处都印了的三笔往来。](../assets/example-exchange.png)
+![图 1 是加島銀行東京支店的往来名单，红框是这家店的名称。图 2 按地方排列。蓝框是两处都印了的三个关系。](../assets/example-exchange.png)
 
 <sub>图：東京銀行集会所編《内外為替取組便覧》，東京銀行集会所，明治 39 年（1906），[银行别之部第 67 页](https://dl.ndl.go.jp/pid/800689/1/40)（1）、[地方别之部第 6 页](https://dl.ndl.go.jp/pid/800689/1/49)（2）。</sub>
+
+图 1 是加島銀行東京支店的往来名单，「自行」就是加島銀行。「同」要看位置：「大阪自行本店」左边的「同同南支店」，前一个「同」是大阪，后一个是自行。
+
+图 2 按地方排列，每行上端是当地的店，下端是它在东京的往来行，这在书前的[凡例](https://dl.ndl.go.jp/pid/800689/1/2)里有说明。这里的「自行」指同一行上端的银行，所以蓝框里的「自行支店」就是加島銀行东京支店。茨木、池田、尼崎三处的出張店两张图里都有，是同一个关系从两端各印了一次。它们可以互相印证，作网络分析时只算一次。
 
 - 有几个候选就都列出来。只印了支店，不换成总店。
 - 名单上没有，不等于没有往来。先看这本书收录了哪些地方。
 
 #### <a id="zh-events"></a>公告和报告
 
-成段的文字，一行写一个主体的一件事，附上原文。目次和标题常常只写第一项，所以要读到正文结束，包括下一栏、下一页。
+成段的文字，一行写一个主体的一件事，附上原文。目录和标题常常只写第一项，所以要读到正文结束，包括下一栏、下一页。
 
-![右为一则告示的开头，左为下一栏。红框是开始办理电信的五个邮局，蓝框是另一则告示里同日废止的三个电信所。](../assets/example-gazette.png)
+![右为第 2615 号告示的开头，左为下一栏。红框是开始办理电信的五个邮局，蓝框是第 2616 号告示废止的三个电信取扱所。](../assets/example-gazette.png)
 
 <sub>图：《官報》第 2631 号，昭和 10 年（1935）10 月 8 日，第 223 页，逓信省告示第 2615 号、第 2616 号。[查看原书](https://dl.ndl.go.jp/pid/2959110/1/2)</sub>
 
-目次里只有一个局，正文却有五个。再和下一则告示对照，其中三个只是原有的电信所改由邮局承接。只读目次会漏四个，只读第一则会多算三个新地点。
+第 2615 号告示从右边印到左边，五个邮局从 10 月 11 日起办理电信（红框）。国会图书馆网站为这一期编的目录，只写了其中的内牧郵便局，只看目录就会漏掉四个。
+
+再看第 2616 号：溝口、下滝、仁豊野三处的电信取扱所办到 10 月 10 日为止，由同名的邮局承接（蓝框）。所以这三处不是新开办，而是换了经办的地方，只读前一则就会弄错。
 
 - 分清发布日期和生效日期，计划、决定和实行。
 - 用当时的说法找词，正误表逐条改。
@@ -676,7 +709,7 @@ npx skills add zhuhao1231/research-skills --skill historical-source-extraction
 |---|---|---|
 | 一张表内 | 行合计、列合计、总计，单价和比率 | 误读、串栏、漏行 |
 | 前后期 | 累计数不应下降；年初 + 增 − 减 = 年末；次年重印的上年数 | 错行、累计数当成单月、缺一期 |
-| 名录内 | 印刷的条目数、目录次序、总店注明的分支数 | 漏录、归错所属 |
+| 名录内 | 印刷的条目数、目录次序、书里注明的分支数 | 漏录、归错所属 |
 | 前后名录 | 前后都有，中间没有 | 漏读的条目 |
 | 两种史料 | 双向查：有史料没数据的，有数据没史料的 | 漏录、误录、同名误并 |
 | 同一件事的两种记载 | 开设和废止、改称和承继、从两端各印一次的关系 | 缺掉的一半，写错的日期 |
@@ -684,25 +717,40 @@ npx skills add zhuhao1231/research-skills --skill historical-source-extraction
 
 **差异的大小能提示原因。** 正好等于一行，多半是漏了或重了这一行；差十倍、百倍，查单位；相邻两行一正一负，多半是错位；各年差一样多，只查差异开始的那一年。
 
-**有两条证据才改。** 下图最右边的「關東州」一栏，各行相加比印刷的通计少 11,710,000，可见其中有一个数不对。红框的 1,307,582 补回漏掉的一位，就是 13,017,582，差额正好补足，这一栏的其他数都做不到。左边的「合計」只算支那各部，不含关东州，所以从行合计看不出这个错。原书的数照录，更正另记。
+**先弄清错的是哪一个数，有证据才改。** 合计对不上，可能是某一项错了，也可能是合计自己印错了。
 
-![一张按港口和地区排列的贸易表。红框是印错的 1,307,582，蓝框是这一栏的通计 49,732,204。](../assets/example-trade.png)
+下图是 1928 年各港对关东州的出口额，每一期都从 1 月累计起。1 至 6 月的表（2）里，各港相加是 38,022,204，印刷的合计是 49,732,204，差 11,710,000。只看图 2 定不了是哪个数错，证据要到这一栏以外去找。
 
-<sub>图：大蔵省編《外国貿易月表》昭和 3 年 7 月（1928），大蔵省，第 104 页「対支貿易額港別表」（1 至 6 月累计）。[查看原书](https://dl.ndl.go.jp/pid/1143018/1/56)</sub>
+![同一张贸易表连续三期中关东州的一栏，和同一册里按商品分的表。红框是印错的神户 1,307,582，蓝框是前后两期的神户，绿框是两张表里相同的合计 49,732,204。](../assets/example-trade.png)
 
-**合计对得上，不等于没有错。** 下图的名录把一家银行在外地的三家支店印在不同的页上，其中第二家没有印银行名。如果归到后一家银行，每一行仍然完整。但总店那里注明「管外支店三（大阪二、石川一）」，一对就能发现。
+<sub>图：大蔵省編《外国貿易月表》（馆藏题名《日本外国貿易月表》），大蔵省，昭和 3 年（1928），[6 月号第 104 页](https://dl.ndl.go.jp/pid/1143009/1/54)（1）、[7 月号第 104 页](https://dl.ndl.go.jp/pid/1143018/1/56)（2）、[8 月号第 104 页](https://dl.ndl.go.jp/pid/1143027/1/54)（3）、[7 月号第 101 页](https://dl.ndl.go.jp/pid/1143018/1/54)（4）。</sub>
 
-![名录的三处局部。一：总店下的注记。二：大阪的两家支店，第二家没有印银行名。三：石川的一家支店。](../assets/example-owada.png)
+- **合计没有错。** 同一册里还有一张按商品分的表（4），关东州的出口总额也是 49,732,204。
+- **错在神户。** 累计数不应该下降。神户 1 至 5 月已有 9,789,606（1），1 至 7 月是 15,813,010（3），中间的 1 至 6 月却只印着 1,307,582。其他各港都没有下降。
+- **应该是 13,017,582。** 其他各港相加是 36,714,622（38,022,204 减去 1,307,582），合计减去它，就得到这个数。它比印出来的 1,307,582 只多一个「1」，也正好落在前后两期之间。
 
-<sub>图：大蔵省銀行局編《銀行総覧》第 32 回，国光印刷，大正 15 年（1926），[第 181 页](https://dl.ndl.go.jp/pid/986296/1/100)（一）、[第 277 页](https://dl.ndl.go.jp/pid/986296/1/148)（二）、[第 176 页](https://dl.ndl.go.jp/pid/986296/1/98)（三）。</sub>
+可见是排印时漏了一个「1」。原书的数照录，更正另记。
 
-**核对全部通过，数据也可能不能直接用。** 下图是相邻两年的统计年鉴。群馬、神奈川、福井三县 1922 年的工场数（2）和 1921 年（1）一模一样，各县相加也等于印刷的总计。表下的注（3）写明了原因：标＊的是大正 10 年（1921）的数。
+**每一行看起来都完整，也可能归错了。** 下图的名录按府县排列支店，银行名只印在它的第一家支店旁边。大和田銀行在大阪有两家支店（2），第二家福島支店旁边没有银行名，很容易归到后面的高岡銀行，而每一行看起来仍然完整。
 
-1922 年自己的数在同一张表的右页。那里按职工人数分组（4），群馬各组相加是 1,193，不是 4,478。把标＊各县的数都换成各组之和，全国总计从 55,455 变成 50,395，正好等于右页各组的总计。
+![名录的三处局部，红框都属于大和田銀行。1：福井县支店名单里的注记。2：大阪的两家支店，第二家没有印银行名。3：石川的一家支店。](../assets/example-owada.png)
 
-![相邻两年的工场表。1：1921 年。2：1922 年，红框的三县和 1921 年相同。3：表下的注。4：1922 年表的右页，按职工人数分组，绿框是同样三县。](../assets/example-yearbook.png)
+<sub>图：大蔵省銀行局編《銀行総覧》第 32 回，国光印刷，大正 15 年（1926），[第 181 页](https://dl.ndl.go.jp/pid/986296/1/100)（1）、[第 277 页](https://dl.ndl.go.jp/pid/986296/1/148)（2）、[第 176 页](https://dl.ndl.go.jp/pid/986296/1/98)（3）。</sub>
+
+书里有别的记载可以核对。大和田銀行的总店在福井县，福井县的支店名单里，它的最后一行注明「管外支店三（大阪二、石川一）」（1），就是说县外有三家支店，大阪两家，石川一家。同大阪（2）、石川（3）的名单一对，就知道福島支店也是它的。
+
+**数字抄得没有错，也可能不能直接用。** 下图是相邻两年的统计年鉴，红框是群馬，蓝框是用来对照的埼玉。群馬 1922 年的工场总数（2）是 4,478，和 1921 年（1）完全相同。表下的注（3）说明了原因：标＊的是大正 10 年（1921）的数，而且把一部分职工不满五人的工场也算在内。
+
+![相邻两年的工场表，红框是群馬，蓝框是埼玉。1：1921 年。2：1922 年，群馬标有＊。3：表下的注。4：1922 年表的右页，按职工人数分组。](../assets/example-yearbook.png)
 
 <sub>图：内閣統計局編《日本帝国統計年鑑》，東京統計協会，[第 42 回第 120 页](https://dl.ndl.go.jp/pid/974431/1/77)（1），[第 43 回第 120 至 121 页](https://dl.ndl.go.jp/pid/974432/1/77)（2 至 4）。</sub>
+
+1922 年的数可以从右页（4）算出来。右页把五人以上的工场按职工人数分组，不印县名，只印左页的编号，群馬是 11，埼玉是 12：
+
+- **群馬：** 484 + 339 + 155 + 154 + 47 + 11 + 3 = 1,193，不是左页的 4,478。
+- **埼玉：** 777 + 486 + 69 + 41 + 38 + 10 + 2 = 1,423，和左页的总数相同，说明这样算是对的。
+
+所以群馬 1922 年用 1,193。两年的收录范围也不同，埼玉同样从 3,031 变成 1,423，不能当成工场减少了一半。
 
 每处差异最后都要有结论：已经改正、原书如此、口径不同，或者没有解决。改正时改出错的那一步，不直接改数据表，改完和上一版逐格比较。没有报错的页也抽几页，对着原图看一遍，没查出来的错只有这样才能发现。
 
@@ -732,13 +780,18 @@ npx skills add zhuhao1231/research-skills --skill historical-source-extraction
 - 「名录里不再出现」不等于「停业」，可能只是低于收录门槛。
 - 有日期的事件可以推算出每年的状态，并注明哪些是当年所印，哪些是推算。
 
-三个例子，都见于《官報》的告示：
+例如下面两则告示。丹波市郵便局的投递、电信和电话办到 1925 年 11 月 20 日为止，由天理教本部前郵便局接办（1）。从 21 日起，两个局都改了名称（2）。
 
-| 史料里的情况 | 怎样连接 |
-|---|---|
-| 三重县有两个上野邮局，一个在伊贺，一个在河芸郡，后者 1924 年改称伊勢上野 | 名称相同，是两个局 |
-| 1925 年 11 月，奈良县丹波市局停办电信，由附近的天理教本部前局接办，次日这个局改称丹波市 | 名称没有变，已经换了一个局 |
-| 1905 年 12 月 7 日的一则告示，同时改了 330 个市内局的名称 | 名称变了，还是原来的局 |
+![两则告示。1：第 1730 号，红框是停办业务的丹波市郵便局，蓝框是接办的天理教本部前郵便局。2：第 1731 号，两个局的原名和新名。](../assets/example-rename.png)
+
+<sub>图：《官報》第 3971 号，大正 14 年（1925）11 月 18 日，逓信省告示第 1730 号（1）、第 1731 号（2），[第 435 页](https://dl.ndl.go.jp/pid/2956121/1/3)、[第 436 页](https://dl.ndl.go.jp/pid/2956121/1/4)。</sub>
+
+| 到 11 月 20 日 | 从 11 月 21 日起 | 怎样连接 |
+|---|---|---|
+| 丹波市郵便局 | 丹波市本町郵便局 | 同一个局，改了名称，不再办理电信 |
+| 天理教本部前郵便局 | 丹波市郵便局 | 同一个局，改了名称，接办了电信 |
+
+「丹波市郵便局」这个名称前后都有，指的却是两个局。只按名称连接，就会把它们当成一个。
 
 ### <a id="zh-delivery"></a>9. 交付
 
@@ -755,15 +808,16 @@ npx skills add zhuhao1231/research-skills --skill historical-source-extraction
 
 | 年 | 府县 | 工场数 | 出处 | 说明 |
 |---|---|---:|---|---|
-| 1921 | 群馬 | 4,478 | 年鉴第 42 回，120 页 | |
-| 1922 | 群馬 | 1,193 | 年鉴第 43 回，121 页 | 120 页印的 4,478 是 1921 年的数，这里用 121 页各组之和 |
-| 1922 | 埼玉 | 1,423 | 年鉴第 43 回，120 页 | |
+| 1921 | 群馬 | 4,478 | 年鉴第 42 回，120 页 | 含一部分不满五人的工场 |
+| 1921 | 埼玉 | 3,031 | 年鉴第 42 回，120 页 | 含一部分不满五人的工场 |
+| 1922 | 群馬 | 1,193 | 年鉴第 43 回，121 页 | 五人以上。120 页印的 4,478 是 1921 年的数，这里用 121 页各组之和 |
+| 1922 | 埼玉 | 1,423 | 年鉴第 43 回，120 页 | 五人以上 |
 
 更正清单的一行：
 
 | 出处 | 位置 | 原书印的 | 改用 | 依据 |
 |---|---|---:|---:|---|
-| 外国貿易月表 1928 年 7 月，104 页 | 輸出，神戸，関東州 | 1,307,582 | 13,017,582 | 这一栏比印刷的通计少 11,710,000，这一格补回漏掉的一位，正好补足 |
+| 外国貿易月表 1928 年 7 月号，104 页 | 1 至 6 月累计，輸出，神戸，関東州 | 1,307,582 | 13,017,582 | 神户 1 至 5 月已有 9,789,606，累计数不应下降；101 页的商品表证明合计没有错；合计减去其他各港，正好是改用的数 |
 
 最后对照设计时写下的标准，一条条都做到了，项目就完成了。小任务不需要这么多，一张表加几句说明就够。
 
@@ -1052,11 +1106,15 @@ AI に画像を見せるのは、二つの場合です。版面がはっきり�
 
 #### <a id="ja-relations"></a>関係の一覧
 
-一行が一つの関係で、両端を書きます。印刷された名称、印刷された地名、対応させた店です。下の図の「自行」は一覧の先頭の銀行自身、「同」は地名のことも銀行のこともあります。青枠の三件は、もう一方の端からも印刷されています。互いの裏づけになり、ネットワークでは一件と数えます。
+一行が一つの関係で、両端を書きます。印刷された名称、印刷された地名、対応させた店です。略した書き方は、位置から元に戻します。
 
-![1は一つの銀行支店の取組先で、赤枠が店の名称。2は地方別の部分。青枠は両方に印刷された三つの取組。](../assets/example-exchange.png)
+![1は加島銀行東京支店の取組先で、赤枠が店の名称。2は地方別の部分。青枠は両方に印刷された三つの関係。](../assets/example-exchange.png)
 
 <sub>図：東京銀行集会所編『内外為替取組便覧』東京銀行集会所、明治39年（1906）、[銀行別之部67ページ](https://dl.ndl.go.jp/pid/800689/1/40)（1）、[地方別之部6ページ](https://dl.ndl.go.jp/pid/800689/1/49)（2）。</sub>
+
+図の1は加島銀行東京支店の取組先の一覧で、「自行」は加島銀行です。「同」は位置によって変わります。「大阪自行本店」の左の「同同南支店」では、初めの「同」が大阪、次の「同」が自行です。
+
+図の2は地方別で、各行の上の端が現地の店、下の端が東京での取組先です。これは本の[凡例](https://dl.ndl.go.jp/pid/800689/1/2)に書かれています。ここの「自行」は同じ行の上の端にある銀行を指すので、青枠の「自行支店」は加島銀行東京支店です。茨木、池田、尼崎の出張店はどちらの図にもあり、同じ関係が両端から一度ずつ印刷されたものです。互いの裏づけになり、ネットワークでは一件と数えます。
 
 - 候補がいくつか残れば、すべて書きます。支店だけが印刷されているとき、本店に置き換えません。
 - 一覧にないことは、関係がなかったことを意味しません。先に、その本がどの地域を収めているかを見ます。
@@ -1065,11 +1123,13 @@ AI に画像を見せるのは、二つの場合です。版面がはっきり�
 
 文章の史料では、一つの主体に起きた一つの出来事を一行に書き、原文を付けます。目次や見出しは最初の一件しか書かないことが多いので、次の段や次のページまで、本文を最後まで読みます。
 
-![右は告示の冒頭、左は次の段。赤枠は電信事務を始める五つの郵便局、青枠は別の告示で同日に廃止される三つの電信取扱所。](../assets/example-gazette.png)
+![右は告示第2615号の冒頭、左は次の段。赤枠は電信事務を始める五つの郵便局、青枠は告示第2616号で廃止される三つの電信取扱所。](../assets/example-gazette.png)
 
 <sub>図：『官報』第2631号、昭和10年（1935）10月8日、223ページ、逓信省告示第2615号・第2616号。[原本を見る](https://dl.ndl.go.jp/pid/2959110/1/2)</sub>
 
-目次には一局しかありませんが、本文には五局あります。次の告示と合わせると、そのうち三局は、もとの電信取扱所を郵便局が引き継いだだけです。目次だけでは四局を落とし、最初の告示だけでは新しい場所を三つ多く数えます。
+告示第2615号は右から左の段へ続き、五つの郵便局が10月11日から電信事務を始めます（赤枠）。国立国会図書館のサイトにあるこの号の目次には、そのうち内牧郵便局しか書かれていません。目次だけを見ると、四局を落とします。
+
+次の第2616号では、溝口、下滝、仁豊野の電信取扱所が10月10日限りで廃止され、同じ名前の郵便局が引き継ぎます（青枠）。この三か所は新しく始まったのではなく、扱う所が変わっただけです。前の告示だけを読むと、ここを間違えます。
 
 - 公布日と施行日、計画と決定と実施を分けます。
 - 当時の言い方で語を探し、正誤表は一件ずつ反映します。
@@ -1082,7 +1142,7 @@ AI に画像を見せるのは、二つの場合です。版面がはっきり�
 |---|---|---|
 | 一つの表 | 行、列、総計。単価や比率 | 誤読、列の入れ違い、行の抜け |
 | 前後の時期 | 累計は減らない。年初＋増−減＝年末。翌年に再掲された前年の数値 | 行のずれ、累計を単月と取り違え、一期の抜け |
-| 名簿の中 | 印刷された件数、目次の順序、本店に注記された支店数 | 抜け、親の取り違え |
+| 名簿の中 | 印刷された件数、目次の順序、本に注記された支店数 | 抜け、親の取り違え |
 | 前後の名簿 | 前後にあって、間にない | 読み落とした項目 |
 | 二つの史料 | 両方向。史料にあってデータにない、データにあって史料にない | 抜け、余分、同名の混同 |
 | 一つの出来事の二つの記録 | 開設と廃止、改称と承継、両端から印刷された関係 | 欠けた片方、日付の誤り |
@@ -1090,25 +1150,40 @@ AI に画像を見せるのは、二つの場合です。版面がはっきり�
 
 **差の大きさが原因を教えます。** ちょうど一行分なら、その行の抜けか重複。十倍、百倍なら単位。隣り合う二行で正負が逆なら、ずれ。毎年同じ差なら、差が始まった年だけを調べます。
 
-**直すのは、根拠が二つあるときだけです。** 下の表では、右端の「關東州」の列の和が、印刷された通計より 11,710,000 少なく、どれか一つの数値が誤っています。赤枠の 1,307,582 に抜けた一桁を補うと 13,017,582 になり、差がちょうど埋まります。この列のほかの数値では、そうなりません。左の「合計」は支那の各部だけの和で、関東州を含まないため、行の合計からはこの誤りが分かりません。印刷された数値は残し、訂正を別に記します。
+**まず、どの数値が誤っているかを確かめ、根拠があるときだけ直します。** 合計が合わないとき、項目の一つが誤っていることも、合計そのものが誤植のこともあります。
 
-![港と地域別の貿易表。赤枠は誤植の 1,307,582、青枠はその列の通計 49,732,204。](../assets/example-trade.png)
+下の図は1928年の各港から關東州への輸出額で、どの号も1月からの累計です。1～6月の表（2）では、各港の和は 38,022,204 ですが、印刷された合計は 49,732,204 で、11,710,000 の差があります。図の2だけでは決められないので、根拠はこの列の外で探します。
 
-<sub>図：大蔵省編『外国貿易月表』昭和3年7月（1928）、大蔵省、104ページ「対支貿易額港別表」（1～6月累計）。[原本を見る](https://dl.ndl.go.jp/pid/1143018/1/56)</sub>
+![続く三号の同じ貿易表の關東州の列と、商品別の表。赤枠は誤植の神戸 1,307,582、青枠は前後の号の神戸、緑枠は二つの表で一致する合計 49,732,204。](../assets/example-trade.png)
 
-**合計が合っても、誤りがないとは言えません。** 下の名鑑では、一つの銀行の三支店が別々のページにあり、二つ目には銀行名がありません。次の銀行に付けても、どの行も整って見えます。しかし本店の所に「管外支店三（大阪二、石川一）」とあり、比べれば分かります。
+<sub>図：大蔵省編『外国貿易月表』（図書館の書名は『日本外国貿易月表』）大蔵省、昭和3年（1928）、[6月号104ページ](https://dl.ndl.go.jp/pid/1143009/1/54)（1）、[7月号104ページ](https://dl.ndl.go.jp/pid/1143018/1/56)（2）、[8月号104ページ](https://dl.ndl.go.jp/pid/1143027/1/54)（3）、[7月号101ページ](https://dl.ndl.go.jp/pid/1143018/1/54)（4）。</sub>
 
-![名鑑の三か所。1：本店の注記。2：大阪の二支店。二つ目には銀行名がない。3：石川の一支店。](../assets/example-owada.png)
+- **合計は正しい。** 同じ号にある商品別の表（4）でも、關東州への輸出総額は 49,732,204 です。
+- **誤りは神戸にある。** 累計は減らないはずです。神戸は1～5月ですでに 9,789,606（1）、1～7月は 15,813,010（3）なのに、間の1～6月は 1,307,582 としか印刷されていません。ほかの港はどこも減っていません。
+- **正しくは 13,017,582。** ほかの港の和は 36,714,622（38,022,204 から 1,307,582 を引いた数）で、合計からこれを引くと、この数値になります。印刷された 1,307,582 より「1」が一つ多いだけで、前後の号の間にも収まります。
+
+つまり、印刷のときに「1」が一つ抜けたのです。印刷された数値は残し、訂正を別に記します。
+
+**どの行も整って見えても、所属を取り違えていることがあります。** 下の名鑑は支店を府県別に並べ、銀行名は最初の支店の横にだけ印刷しています。大和田銀行は大阪に二つの支店があり（2）、二つ目の福島支店には銀行名がありません。次の高岡銀行に付けてしまいやすく、それでもどの行も整って見えます。
+
+![名鑑の三か所。赤枠はどれも大和田銀行。1：福井県の支店の一覧にある注記。2：大阪の二支店。二つ目には銀行名がない。3：石川の一支店。](../assets/example-owada.png)
 
 <sub>図：大蔵省銀行局編『銀行総覧』第32回、国光印刷、大正15年（1926）、[181ページ](https://dl.ndl.go.jp/pid/986296/1/100)（1）、[277ページ](https://dl.ndl.go.jp/pid/986296/1/148)（2）、[176ページ](https://dl.ndl.go.jp/pid/986296/1/98)（3）。</sub>
 
-**照合をすべて通っても、そのままでは使えないことがあります。** 下は続く二年の統計年鑑です。群馬、神奈川、福井の1922年の工場数（2）は1921年（1）とまったく同じで、それでも各県の和は印刷された総計と合います。理由は表の下の注（3）にあります。＊の付いた数は大正10年（1921）のものです。
+この本には、確かめられる記載がほかにあります。大和田銀行の本店は福井県にあり、福井県の支店の一覧では、最後の行に「管外支店三（大阪二、石川一）」とあります（1）。県外の支店は三つで、大阪に二つ、石川に一つという意味です。大阪（2）と石川（3）の一覧と比べれば、福島支店もこの銀行のものと分かります。
 
-1922年の数は、同じ表の右ページにあります。職工数で分けた工場数（4）を足すと、群馬は4,478ではなく1,193です。＊の付いた県をすべて各組の和に置き換えると、全国の総計は55,455から50,395になり、右ページの各組の総計とちょうど一致します。
+**正しく写した数値でも、そのままでは使えないことがあります。** 下は続く二年の統計年鑑で、赤枠が群馬、青枠が比較のための埼玉です。群馬の1922年の工場総数（2）は4,478で、1921年（1）とまったく同じです。理由は表の下の注（3）にあります。＊の付いた数は大正10年（1921）のもので、しかも職工五人未満の工場を一部含みます。
 
-![続く二年の工場表。1：1921年。2：1922年。赤枠の三県は1921年と同じ。3：表の下の注。4：1922年の表の右ページ。職工数別で、緑枠が同じ三県。](../assets/example-yearbook.png)
+![続く二年の工場表。赤枠は群馬、青枠は埼玉。1：1921年。2：1922年。群馬に＊がある。3：表の下の注。4：1922年の表の右ページ。職工数別。](../assets/example-yearbook.png)
 
 <sub>図：内閣統計局編『日本帝国統計年鑑』東京統計協会、[第42回120ページ](https://dl.ndl.go.jp/pid/974431/1/77)（1）、[第43回120〜121ページ](https://dl.ndl.go.jp/pid/974432/1/77)（2〜4）。</sub>
+
+1922年の数は、右ページ（4）から計算できます。右ページは五人以上の工場を職工数で分けています。県名はなく、左ページの番号だけがあり、群馬は11、埼玉は12です。
+
+- **群馬：** 484 + 339 + 155 + 154 + 47 + 11 + 3 = 1,193。左ページの4,478とは違います。
+- **埼玉：** 777 + 486 + 69 + 41 + 38 + 10 + 2 = 1,423。左ページの総数と同じで、この計算が正しいと分かります。
+
+そこで、群馬の1922年には1,193を使います。二つの年は収録の範囲も違います。埼玉も3,031から1,423に変わっていて、工場が半分に減ったと読んではいけません。
 
 どの差にも、最後は結論を付けます。訂正した、原本どおり、定義が違う、未解決、のどれかです。データの表を直接直すのではなく、誤りの出た段階を直し、前の版とセルごとに比べます。誤りの出ていないページもいくつか選び、画像と照らし合わせます。どの検証にもかからない誤りは、こうしないと見つかりません。
 
@@ -1138,13 +1213,18 @@ AI に画像を見せるのは、二つの場合です。版面がはっきり�
 - 「名簿に出なくなった」は「廃業」ではありません。収録の基準を下回っただけかもしれません。
 - 日付のある出来事から各年の状態を計算できます。その年に印刷されたものか、推定かを書き分けます。
 
-三つの例です。どれも『官報』の告示によります。
+たとえば、次の二つの告示です。丹波市郵便局は郵便物の集配、電信、電話の事務を1925年11月20日限りでやめ、天理教本部前郵便局が引き継ぎます（1）。21日から、二つの局はどちらも改称します（2）。
 
-| 史料の記載 | つなぎ方 |
-|---|---|
-| 三重県には上野郵便局が二つあり、一つは伊賀、一つは河芸郡にあった。後者は1924年に伊勢上野と改称 | 同じ名称で、二つの局 |
-| 1925年11月、奈良県の丹波市局が電信をやめ、近くの天理教本部前局が引き継いだ。この局は翌日、丹波市と改称 | 名称は同じでも、別の局 |
-| 1905年12月7日の一つの告示で、市内の330局が改称 | 名称は変わっても、同じ局 |
+![二つの告示。1：第1730号。赤枠は事務をやめる丹波市郵便局、青枠は引き継ぐ天理教本部前郵便局。2：第1731号。二つの局の元の名称と新しい名称。](../assets/example-rename.png)
+
+<sub>図：『官報』第3971号、大正14年（1925）11月18日、逓信省告示第1730号（1）、第1731号（2）、[435ページ](https://dl.ndl.go.jp/pid/2956121/1/3)、[436ページ](https://dl.ndl.go.jp/pid/2956121/1/4)。</sub>
+
+| 11月20日まで | 11月21日から | つなぎ方 |
+|---|---|---|
+| 丹波市郵便局 | 丹波市本町郵便局 | 同じ局が改称した。電信は扱わなくなった |
+| 天理教本部前郵便局 | 丹波市郵便局 | 同じ局が改称した。電信を引き継いだ |
+
+「丹波市郵便局」という名称は前にも後にもありますが、指しているのは二つの別の局です。名称だけでつなぐと、一つの局になってしまいます。
 
 ### <a id="ja-delivery"></a>9. 納品
 
@@ -1161,15 +1241,16 @@ AI に画像を見せるのは、二つの場合です。版面がはっきり�
 
 | 年 | 府県 | 工場数 | 出典 | 説明 |
 |---|---|---:|---|---|
-| 1921 | 群馬 | 4,478 | 年鑑第42回、120ページ | |
-| 1922 | 群馬 | 1,193 | 年鑑第43回、121ページ | 120ページの4,478は1921年の数。121ページの各組の和を使う |
-| 1922 | 埼玉 | 1,423 | 年鑑第43回、120ページ | |
+| 1921 | 群馬 | 4,478 | 年鑑第42回、120ページ | 五人未満の工場を一部含む |
+| 1921 | 埼玉 | 3,031 | 年鑑第42回、120ページ | 五人未満の工場を一部含む |
+| 1922 | 群馬 | 1,193 | 年鑑第43回、121ページ | 五人以上。120ページの4,478は1921年の数。121ページの各組の和を使う |
+| 1922 | 埼玉 | 1,423 | 年鑑第43回、120ページ | 五人以上 |
 
 訂正の一覧の一行です。
 
 | 出典 | 位置 | 印刷 | 採用 | 根拠 |
 |---|---|---:|---:|---|
-| 外国貿易月表 1928年7月、104ページ | 輸出、神戸、関東州 | 1,307,582 | 13,017,582 | この列は印刷された通計より11,710,000少なく、このセルの抜けた一桁を補うとちょうど埋まる |
+| 外国貿易月表 1928年7月号、104ページ | 1～6月累計、輸出、神戸、關東州 | 1,307,582 | 13,017,582 | 神戸は1～5月ですでに 9,789,606 で、累計は減らないはず。101ページの商品別の表から合計は正しいと分かる。合計からほかの港を引くと、採用した数値になる |
 
 最後に、設計で書いた条件に戻ります。すべて満たしていれば完了です。小さな作業なら、表一つと短い説明で足ります。
 

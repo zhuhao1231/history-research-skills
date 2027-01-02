@@ -101,11 +101,11 @@ For example, a work of epidemiology from 1855, read for the question "How can an
 >
 > **On what evidence.** Cholera deaths in the area in the first seven weeks of the 1854 epidemic, traced house by house to the company supplying the water. Where residents did not know, he told the two waters apart by their salt content (from p. 77).
 >
-> **Main claims.** The customers of the two companies lived side by side and differed neither in condition nor in occupation, and most did not know whose water they had (pp. 74–75). In seven weeks there were 315 deaths per 10,000 houses with one company, 37 with the other, and 59 in the rest of London (Table IX, p. 86).
+> **Main claims.** The customers of the two companies lived side by side and differed neither in condition nor in occupation, and in most cases they did not know whose water they had (p. 75). In seven weeks there were 315 deaths per 10,000 houses with one company, 37 with the other, and 59 in the rest of London (Table IX, p. 86).
 >
 > **Use for this question.** A clear early case of a natural comparison. Cite the argument for comparability together with Table IX.
 >
-> **Cautions.** *The author's own:* in some districts, the supply for the last three weeks was calculated from the first four (from p. 82). *Noticed while reading:* the rates count houses, not people. That the two groups were alike is stated in these pages, not shown in a table.
+> **Cautions.** *The author's own:* in some districts, the supply for the last three weeks was calculated from the first four (p. 83). *Noticed while reading:* the rates count houses, not people. That the two groups were alike is stated in these pages, not shown in a table.
 >
 > **What was read.** Pages 74 to 86, not the rest.
 
@@ -117,7 +117,7 @@ A summary is shown to you first and saved only if you want to keep it. It helps 
 
 The order is by question, not source by source: where they differ, on what grounds, and what would settle it.
 
-When two accounts differ, first ask whether they measure the same thing. Period, sample and definition may all be different. In the book above, the gap between the same two companies is fourteen times in one place and eight to nine times in another. The figures do not conflict: the first covers four weeks, the second all seven.
+When two accounts differ, first ask whether they measure the same thing. Period, sample and definition may all be different. In the book above, the gap between the same two companies is fourteen times on p. 80 and eight to nine times on p. 86. The figures do not conflict: the first covers four weeks, the second all seven.
 
 Also ask whether the evidence is independent. Two papers using the same data count as one basis.
 
@@ -162,7 +162,7 @@ When a section is finished, or before the paper is submitted, every citation in 
 
 If a sentence without quotation marks follows a source too closely, the AI points it out, and you choose between rewriting and quoting.
 
-**A program can compare the quotations.** It reads a draft in Word, Markdown or plain text, compares it word for word with the source texts you give it, and changes no files. This draft has three quotations. The sources given were Article 29 of the Meiji Constitution and the page from Darwin above:
+**A program can compare the quotations.** It reads a draft in Word, Markdown or plain text, compares it word for word with the source texts you give it, and changes no files. This draft has three quotations. The sources given were Article 29 of the Meiji Constitution and the page from Darwin above. The number in front of each item is its line in the draft:
 
 ```text
     1  只差字形 / spelling only  日本臣民ハ法律ノ範囲内ニ於テ言論著作印行集会及結社ノ自由ヲ有ス  ← meiji_constitution_art29.md
@@ -175,7 +175,7 @@ If a sentence without quotation marks follows a source too closely, the AI point
     4  没找到 / not found  the Survival of the Fittest is more accu…
 ```
 
-The first only uses modern characters. The second has "name" where Darwin wrote "term". The third is not in the first edition at all, because it was added in the fifth.
+The first only uses modern characters. The second has "name" where Darwin wrote "term", and a comma is missing. The third is not in the first edition at all, because it was added in the fifth.
 
 "Exact" in the program means the same as the text you gave it. If that text was made from a scan, it may contain errors of its own. So the last look at the page is yours. Tick each item in the table once you have seen it.
 
@@ -321,11 +321,11 @@ AI 先总结、比较，帮你决定读什么；要紧的部分自己读，想�
 >
 > **凭什么：** 1854 年疫情头七周这一带的霍乱死亡，一户一户查出由哪家公司供水。住户说不清的，用水里的含盐量分辨。（第 77 页起）
 >
-> **主要说法：** 两家的用户在同一条街上混着住，境况和职业没有差别，多数人不知道自己用的是哪家的水（第 74 至 75 页）。七周里每一万户的死亡数，一家是 315，另一家是 37，伦敦其他地方是 59（表 IX，第 86 页）。
+> **主要说法：** 两家的用户在同一条街上混着住，境况和职业没有差别，多数时候住户自己也不知道用的是哪家的水（第 75 页）。七周里每一万户的死亡数，一家是 315，另一家是 37，伦敦其他地方是 59（表 IX，第 86 页）。
 >
 > **对这个问题有什么用：** 一个清楚的早期自然对照，可以引「两组可比」的论证和表 IX。
 >
-> **要小心的：** *作者自己说的：* 有些地区后三周的供水来源，是按前四周的比例推算的。（第 82 页起）*读的时候看出来的：* 分母是户数，不是人数；两组情况相同，这几页里只是说明，没有列表证明。
+> **要小心的：** *作者自己说的：* 有些地区后三周的供水来源，是按前四周的比例推算的。（第 83 页）*读的时候看出来的：* 分母是户数，不是人数；两组情况相同，这几页里只是说明，没有列表证明。
 >
 > **读了哪些：** 第 74 至 86 页，其余没有读。
 
@@ -337,7 +337,7 @@ AI 先总结、比较，帮你决定读什么；要紧的部分自己读，想�
 
 按问题排，不逐篇复述：哪里不同，各凭什么，还要看什么才判断得了。
 
-说法不同，先看比的是不是同一样东西，年代、样本、定义都可能不一样。上面这本书里，同样两家公司的差距，一处写十四倍，一处写八到九倍。两个数并不矛盾：前一个是头四周，后一个是七周合计。
+说法不同，先看比的是不是同一样东西，年代、样本、定义都可能不一样。上面这本书里，同样两家公司的差距，第 80 页写十四倍，第 86 页写八到九倍。两个数并不矛盾：前一个是头四周，后一个是七周合计。
 
 也要看根据是不是独立的。两篇论文用同一套数据，只算一个根据。
 
@@ -382,7 +382,7 @@ AI 先总结、比较，帮你决定读什么；要紧的部分自己读，想�
 
 没加引号、却和原文很像的句子，AI 会指出来，由你决定改写还是改成直接引用。
 
-**引文可以用程序比对。** 它读 Word、Markdown 和纯文本的稿子，和你给的原文逐字比，不改任何文件。下面这份稿子引了三处，原文给的是《大日本帝国憲法》第二十九条和上面的第 61 页：
+**引文可以用程序比对。** 它读 Word、Markdown 和纯文本的稿子，和你给的原文逐字比，不改任何文件。下面这份稿子引了三处，原文给的是《大日本帝国憲法》第二十九条和上面达尔文书的第 61 页。每条开头的数字，是它在稿子里的第几行：
 
 ```text
     1  只差字形 / spelling only  日本臣民ハ法律ノ範囲内ニ於テ言論著作印行集会及結社ノ自由ヲ有ス  ← meiji_constitution_art29.md
@@ -395,7 +395,7 @@ AI 先总结、比较，帮你决定读什么；要紧的部分自己读，想�
     4  没找到 / not found  the Survival of the Fittest is more accu…
 ```
 
-第一处只是用了新字形；第二处把 term 写成了 name；第三处在第 1 版里没有，是第 5 版才加的话。
+第一处只是用了新字形；第二处把 term 写成了 name，还漏了一个逗号；第三处在第 1 版里没有，是第 5 版才加的话。
 
 程序显示「一致」，只说明和你给的那份文字相同。如果那份文字是扫描识别来的，它本身可能有错字。所以最后还是由你看原页，看过一条，在核查表上勾一条。
 
@@ -541,11 +541,11 @@ AI が要約と比較をし、何を読むかを決める手伝いをします�
 >
 > **根拠：** 1854 年の流行の最初の七週間に、この地域で出たコレラの死者について、どの会社が給水していたかを一軒ずつ調べた。住人に分からないときは、水の塩分で見分けた（77 ページ以降）。
 >
-> **主な主張：** 両社の利用者は同じ街路に混じって住み、境遇にも職業にも違いがなく、多くはどちらの水か知らなかった（74〜75 ページ）。七週間の一万戸あたりの死者は、一方が 315、他方が 37、ロンドンのほかの地域が 59（表 IX、86 ページ）。
+> **主な主張：** 両社の利用者は同じ街路に混じって住み、境遇にも職業にも違いがなく、たいていは、自分がどちらの水を使っているか知らなかった（75 ページ）。七週間の一万戸あたりの死者は、一方が 315、他方が 37、ロンドンのほかの地域が 59（表 IX、86 ページ）。
 >
 > **この問いにどう使えるか：** 自然にできた比較の、分かりやすい初期の例。二つの集団が比べられるという議論と、表 IX を引ける。
 >
-> **注意する点：** *著者自身が書いていること：* 一部の地域では、後の三週間の給水元を、最初の四週間の割合から計算している（82 ページ以降）。*読んで気づいたこと：* 分母は人数ではなく戸数。両者の条件が同じだという点は、このページの範囲では述べているだけで、表では示していない。
+> **注意する点：** *著者自身が書いていること：* 一部の地域では、後の三週間の給水元を、最初の四週間の割合から計算している（83 ページ）。*読んで気づいたこと：* 分母は人数ではなく戸数。両者の条件が同じだという点は、このページの範囲では述べているだけで、表では示していない。
 >
 > **どこを読んだか：** 74〜86 ページ。ほかは読んでいない。
 
@@ -557,7 +557,7 @@ AI が要約と比較をし、何を読むかを決める手伝いをします�
 
 資料ごとではなく、問いごとに並べます。どこが違い、それぞれ何を根拠にし、何を見れば決められるかを書きます。
 
-言うことが違えば、まず同じものを測っているかを見ます。時期、標本、定義が違うかもしれません。上の本でも、同じ二社の差が、ある箇所では十四倍、別の箇所では八倍から九倍と書かれています。矛盾ではなく、前者は最初の四週間、後者は七週間の合計です。
+言うことが違えば、まず同じものを測っているかを見ます。時期、標本、定義が違うかもしれません。上の本でも、同じ二社の差が、80 ページでは十四倍、86 ページでは八倍から九倍と書かれています。矛盾ではなく、前者は最初の四週間、後者は七週間の合計です。
 
 根拠が独立しているかも見ます。同じデータを使った論文が二本あっても、根拠は一つと数えます。
 
@@ -602,7 +602,7 @@ AI が要約と比較をし、何を読むかを決める手伝いをします�
 
 引用符がないのに原文とよく似た文があれば、AI が知らせます。書き直すか、直接引用にするかは自分で決めます。
 
-**引用文はプログラムで照合できます。** Word、Markdown、テキストの原稿を読み、渡した原文と一字ずつ比べます。ファイルは変更しません。次の原稿には引用が三つあります。原文として渡したのは、大日本帝国憲法第二十九条と、上のダーウィンのページです。
+**引用文はプログラムで照合できます。** Word、Markdown、テキストの原稿を読み、渡した原文と一字ずつ比べます。ファイルは変更しません。次の原稿には引用が三つあります。原文として渡したのは、大日本帝国憲法第二十九条と、上のダーウィンのページです。各項目の先頭の数字は、原稿の何行目かを示します。
 
 ```text
     1  只差字形 / spelling only  日本臣民ハ法律ノ範囲内ニ於テ言論著作印行集会及結社ノ自由ヲ有ス  ← meiji_constitution_art29.md
@@ -615,7 +615,7 @@ AI が要約と比較をし、何を読むかを決める手伝いをします�
     4  没找到 / not found  the Survival of the Fittest is more accu…
 ```
 
-一つ目は新字体にしただけ（spelling only）。二つ目は term を name と書き違えています（differs）。三つ目は初版にはなく（not found）、第 5 版で加わった言葉です。
+一つ目は新字体にしただけ（spelling only）。二つ目は term を name と書き違え、コンマも一つ抜けています（differs）。三つ目は初版にはなく（not found）、第 5 版で加わった言葉です。
 
 プログラムの「一致 / exact」は、渡した文章と同じという意味です。その文章がスキャンから作ったものなら、そこに誤字があるかもしれません。ですから、最後は自分で原本を見て、見たものから表に印を付けます。
 

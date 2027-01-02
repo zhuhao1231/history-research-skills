@@ -12,6 +12,7 @@ A check points to places worth looking at. It does not decide, and silence does 
 - When several cells are doubtful, solve the table as a whole: among the readings at hand, take the set that satisfies the most printed sums. A wrong set can close as well, so this only shows which cells to look at on the page.
 - Unit price, average, share and other fixed relations between two columns.
 - A printed total can be misread or misprinted too. First establish whether the listed items are complete, how figures were rounded, and in what unit. A total computed from the items cannot confirm the items.
+- When a column does not add up, it does not show by itself whether an item or the total is wrong. Look for the same total in another table, such as the one by commodity or by country, and for the item in the periods before and after.
 
 **Between periods**
 
@@ -25,7 +26,7 @@ A check points to places worth looking at. It does not decide, and silence does 
 
 - Entries per section against the printed counts.
 - Contents list or index against the text, aligned in order. This finds missed entries and wrong headings.
-- Parents and dependants: every parent in the branch list also stands in the main list; the number of branches equals the number printed with the parent; offices elsewhere equal the note under the home entry, for example 管外支店三（大阪二、石川一）.
+- Parents and dependants: every parent in the branch list also stands in the main list; the number of branches equals the number the book prints. A directory ordered by prefecture may give it in the branch list of the home prefecture, for example 管外支店三（大阪二、石川一）, three branches outside the prefecture.
 - An entry that lacks everything its kind normally has (no founding date, no capital) is often part of the entry before it.
 
 **Between two sources of the same thing**
@@ -59,7 +60,7 @@ A national total can agree while errors in different places cancel out. Compare 
 
 Give each difference one of these endings, with its evidence: misread, corrected; printed so in the book, kept; different definition or date; not resolved. Once settled, it is not raised again unless new evidence appears. "Different definition" needs a look at the explanatory notes, not a guess.
 
-**What justifies a correction.** Two sums that point to the same cell and value; or the same value read at a second printed place; or the image. One sum that is off only says where to look. A difference alone is never entered as a value. Agreement among repeated readings of one poor image does not count against two sums.
+**What justifies a correction.** First establish which figure is wrong, the item or the total. Then: two sums that point to the same cell and value; or the same value read at a second printed place; or a total confirmed elsewhere, while the running totals before and after rule out the printed item; or, for a misreading, the image. One sum that is off only says where to look. A difference alone is never entered as a value. Agreement among repeated readings of one poor image does not count against two sums.
 
 ## What a check cannot see
 
