@@ -9,7 +9,7 @@
       "name": "historical-source-extraction",
       "source": "./",
       "description": "Turn printed historical sources into checked data, from project design to delivery, with every figure and event traced to its page",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "license": "MIT",
       "strict": false,
       "skills": ["./skills/historical-source-extraction"]
@@ -18,7 +18,7 @@
       "name": "research-knowledge-base",
       "source": "./",
       "description": "Keep, read, search and cite research material on your own computer: set up folders, summarise and take notes, find sources, check citations",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "license": "MIT",
       "strict": false,
       "skills": ["./skills/research-knowledge-base"]

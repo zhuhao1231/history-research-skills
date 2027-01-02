@@ -1,0 +1,21 @@
+{
+  "name": "historical-source-extraction",
+  "version": "0.2.1",
+  "description": "Turns printed historical sources, especially those of modern Japan and China, into checked data in which every value can be traced to its page",
+  "author": {
+    "name": "Hao Zhu (朱浩)"
+  },
+  "homepage": "https://github.com/zhuhao1231/research-skills/blob/main/docs/historical-source-extraction.md",
+  "repository": "https://github.com/zhuhao1231/research-skills",
+  "license": "MIT",
+  "keywords": [
+    "history",
+    "economic-history",
+    "digital-humanities",
+    "ocr",
+    "historical-data"
+  ],
+  "skills": [
+    "./"
+  ]
+}

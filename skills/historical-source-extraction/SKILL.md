@@ -5,7 +5,7 @@ license: MIT (see LICENSE.txt)
 compatibility: The instructions need no installation. The scripts need Python 3.9 or later and a few packages, listed at the top of each script. OCR engines are installed separately.
 metadata:
   author: "Hao Zhu (朱浩)"
-  version: "0.2.0"
+  version: "0.2.1"
 ---
 
 # Extracting data from historical sources

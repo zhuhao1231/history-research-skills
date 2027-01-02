@@ -1,11 +1,21 @@
 cff-version: 1.2.0
 message: "If you use these skills in your research, please cite them as below."
 title: "Research skills"
+abstract: "Two agent skills for research. Historical source extraction turns printed historical sources, especially those of modern Japan and China, into checked data in which every value can be traced to its page. Research knowledge base keeps, reads, searches and cites research material in any field."
 type: software
 authors:
   - family-names: Zhu
     given-names: Hao
     alias: 朱浩
-version: 0.2.0
+version: 0.2.1
 license: MIT
 repository-code: "https://github.com/zhuhao1231/research-skills"
+keywords:
+  - agent skills
+  - historical sources
+  - data extraction
+  - OCR
+  - economic history
+  - digital humanities
+  - knowledge base
+  - citation

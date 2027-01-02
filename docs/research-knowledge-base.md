@@ -213,7 +213,7 @@ The templates are in [assets](../skills/research-knowledge-base/assets/). The sk
 [MIT](../LICENSE). You may use and change it if you keep the copyright notice.
 
 ```text
-Zhu, Hao (朱浩). Research skills: Research knowledge base, version 0.2.0. MIT License. https://github.com/zhuhao1231/research-skills
+Zhu, Hao (朱浩). Research skills: Research knowledge base, version 0.2.1. MIT License. https://github.com/zhuhao1231/research-skills
 ```
 
 </details>
@@ -433,7 +433,7 @@ AI 先总结、比较，帮你决定读什么；要紧的部分自己读，想�
 采用 [MIT 许可](../LICENSE)，可以自由使用和修改，但要保留版权声明。
 
 ```text
-Zhu, Hao (朱浩). Research skills: Research knowledge base, version 0.2.0. MIT License. https://github.com/zhuhao1231/research-skills
+Zhu, Hao (朱浩). Research skills: Research knowledge base, version 0.2.1. MIT License. https://github.com/zhuhao1231/research-skills
 ```
 
 </details>
@@ -653,7 +653,7 @@ AI が要約と比較をし、何を読むかを決める手伝いをします�
 [MIT ライセンス](../LICENSE)です。著作権表示を残せば、自由に利用・改変できます。
 
 ```text
-Zhu, Hao (朱浩). Research skills: Research knowledge base, version 0.2.0. MIT License. https://github.com/zhuhao1231/research-skills
+Zhu, Hao (朱浩). Research skills: Research knowledge base, version 0.2.1. MIT License. https://github.com/zhuhao1231/research-skills
 ```
 
 </details>

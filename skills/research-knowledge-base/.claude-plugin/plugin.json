@@ -1,0 +1,21 @@
+{
+  "name": "research-knowledge-base",
+  "version": "0.2.1",
+  "description": "Keeps, reads, searches and cites research material on your own computer: folders, summaries, notes, provenance and citation checks",
+  "author": {
+    "name": "Hao Zhu (朱浩)"
+  },
+  "homepage": "https://github.com/zhuhao1231/research-skills/blob/main/docs/research-knowledge-base.md",
+  "repository": "https://github.com/zhuhao1231/research-skills",
+  "license": "MIT",
+  "keywords": [
+    "research",
+    "knowledge-base",
+    "note-taking",
+    "literature-review",
+    "citation"
+  ],
+  "skills": [
+    "./"
+  ]
+}

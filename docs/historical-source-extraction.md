@@ -426,7 +426,7 @@ The skill is written in English, and you can use it in any language. The program
 [MIT](../LICENSE). You may use and change it if you keep the copyright notice.
 
 ```text
-Zhu, Hao (朱浩). Research skills: Historical source extraction, version 0.2.0. MIT License. https://github.com/zhuhao1231/research-skills
+Zhu, Hao (朱浩). Research skills: Historical source extraction, version 0.2.1. MIT License. https://github.com/zhuhao1231/research-skills
 ```
 
 </details>
@@ -859,7 +859,7 @@ npx skills add zhuhao1231/research-skills --skill historical-source-extraction
 采用 [MIT 许可](../LICENSE)，可以自由使用和修改，但要保留版权声明。
 
 ```text
-Zhu, Hao (朱浩). Research skills: Historical source extraction, version 0.2.0. MIT License. https://github.com/zhuhao1231/research-skills
+Zhu, Hao (朱浩). Research skills: Historical source extraction, version 0.2.1. MIT License. https://github.com/zhuhao1231/research-skills
 ```
 
 </details>
@@ -1292,7 +1292,7 @@ AI に画像を見せるのは、二つの場合です。版面がはっきり�
 [MIT ライセンス](../LICENSE)です。著作権表示を残せば、自由に利用・改変できます。
 
 ```text
-Zhu, Hao (朱浩). Research skills: Historical source extraction, version 0.2.0. MIT License. https://github.com/zhuhao1231/research-skills
+Zhu, Hao (朱浩). Research skills: Historical source extraction, version 0.2.1. MIT License. https://github.com/zhuhao1231/research-skills
 ```
 
 </details>

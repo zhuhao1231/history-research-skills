@@ -5,7 +5,7 @@ license: MIT (see LICENSE.txt)
 compatibility: Needs an AI tool that can read and write files. The quotation checker needs Python 3.9 or later and nothing else.
 metadata:
   author: "Hao Zhu (朱浩)"
-  version: "0.2.0"
+  version: "0.2.1"
 ---
 
 # A knowledge base for research
